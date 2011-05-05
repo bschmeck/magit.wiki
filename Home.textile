@@ -1,3 +1,3 @@
 Welcome to the magit wiki!
 
-More information can be found "there":http://philjackson.github.com/magit/
+More information can be found "there":http://magit.github.com/magit/
