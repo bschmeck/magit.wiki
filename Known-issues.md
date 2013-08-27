@@ -1,4 +1,4 @@
-## Commit mode and emacsclient
+### Commit mode and emacsclient
 
 Magit recently switched to [git-commit-mode](https://github.com/magit/git-modes) to edit commit messages. This caused a few problems with emacsclient and these issues are being investigated:
 
@@ -6,13 +6,13 @@ Magit recently switched to [git-commit-mode](https://github.com/magit/git-modes)
 * In progress [801 - magit-commit-internal still has serious quirks](https://github.com/magit/magit/issues/801)
 * In progress [771 - Window management is awkward](https://github.com/magit/magit/issues/771)
 
-## Commit popup
+### Commit popup
 
 The command used to initiate a commit (`c`) is now a popup like other major commands. This was done for consistency with the rest of Magit and because it is no longer possible to turn on `--amend` while editing the message.
 
 * [766 - Committing always pops the options buffer](https://github.com/magit/magit/issues/766)
 
-## Commit popup key bindings
+### Commit popup key bindings
 
 Unfortunately some bad key bindings were chosen in the key popup. `-a` was used to mean `--amend` but for consistency with git `-a` should mean `--all`. We are fixing this in two steps to avoid tears when someone presses `-a` and means `--amend` and not `--all`.
 
@@ -24,7 +24,7 @@ Also see
 
 * [783 - commit popup key bindings](https://github.com/magit/magit/issues/783)
 
-## Marmalade package
+### Marmalade package
 
 If you are using the development version of Emacs you have to also use the development version of Magit by either using Melpa or installing Magit from git.  This is due to an incompatible change in `delete-directory` in Emacs-bzr.
 
