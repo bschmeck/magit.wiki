@@ -1,11 +1,31 @@
-## Rebase mode
-
 ## Commit mode and emacsclient
-Magit recently switched to [git-commit-mode](https://github.com/magit/git-modes) to edit commits. This caused a few problems with emacsclient and these issues are being investigated:
+
+Magit recently switched to [git-commit-mode](https://github.com/magit/git-modes) to edit commit messages. This caused a few problems with emacsclient and these issues are being investigated:
+
 * [805 - Magit cannot access Emacs server on Windows](https://github.com/magit/magit/issues/805)
+* In progress [801 - magit-commit-internal still has serious quirks](https://github.com/magit/magit/issues/801)
+* In progress [771 - Window management is awkward](https://github.com/magit/magit/issues/771)
+
+## Commit popup
+
+The command used to initiate a commit (`c`) is now a popup like other major commands. This was done for consistency with the rest of Magit and because it is no longer possible to turn on `--amend` while editing the message.
+
+* [766 - Committing always pops the options buffer](https://github.com/magit/magit/issues/766)
+
+## Commit popup key bindings
+
+Unfortunately some bad key bindings were chosen in the key popup. `-a` was used to mean `--amend` but for consistency with git `-a` should mean `--all`. We are fixing this in two steps to avoid tears when someone presses `-a` and means `--amend` and not `--all`.
+
+* Original mistake: `-a` => `--amend`, `-A` => `--all`
+* Current: `-r` => `--amend`, `-A` => `--all`, `-a` unbound
+* Goal: `-r` => `--amend`, `-a` => `--all`, `-A` unbound
+
+Also see
+
+* [783 - commit popup key bindings](https://github.com/magit/magit/issues/783)
 
 ## Marmalade package
+
 If you are using the development version of Emacs you have to also use the development version of Magit by either using Melpa or installing Magit from git.  This is due to an incompatible change in `delete-directory` in Emacs-bzr.
 
-* https://github.com/magit/magit/issues/684
-* https://github.com/magit/magit/commit/ff24d86ef9ee5cb76e08b9ba115f6c92e8c5ec2e
+* [684 - Eager macro-expansion failure: (wrong-type-argument listp 128)](https://github.com/magit/magit/issues/684)
