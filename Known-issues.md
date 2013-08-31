@@ -12,6 +12,10 @@ The command used to initiate a commit (`c`) is now a popup like other major comm
 
 * [766 - Committing always pops the options buffer](https://github.com/magit/magit/issues/766)
 
+### Commit popup blocks other operation
+
+This will be fixed. But we won't restore toggling between `--amend`/new commit while editing the message. Doing that makes very little sense.
+
 ### Commit popup key bindings
 
 Unfortunately some bad key bindings were chosen in the key popup. `-a` was used to mean `--amend` but for consistency with git `-a` should mean `--all`. We are fixing this in two steps to avoid tears when someone presses `-a` and means `--amend` and not `--all`.
