@@ -1,3 +1,5 @@
+* [830 - I am VERY SORRY to have caused this breakage and I am taking full responsibility](https://github.com/magit/magit/issues/830)
+
 ### Commit mode and emacsclient
 
 Magit recently switched to [git-commit-mode](https://github.com/magit/git-modes) to edit commit messages. This caused a few problems with emacsclient and these issues are being investigated:
