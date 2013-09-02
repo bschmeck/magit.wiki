@@ -7,6 +7,7 @@ Magit recently switched to [git-commit-mode](https://github.com/magit/git-modes)
 * [805 - Magit cannot access Emacs server on Windows](https://github.com/magit/magit/issues/805)
 * In progress [801 - magit-commit-internal still has serious quirks](https://github.com/magit/magit/issues/801)
 * In progress [771 - Window management is awkward](https://github.com/magit/magit/issues/771)
+* Full list of related [open](https://github.com/magit/magit/issues?milestone=10&state=open) and [closed](https://github.com/magit/magit/issues?milestone=10&page=1&state=closed) issues.
 
 ### Commit popup
 
