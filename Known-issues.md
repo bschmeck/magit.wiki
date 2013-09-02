@@ -14,9 +14,11 @@ The command used to initiate a commit (`c`) is now a popup like other major comm
 
 * [766 - Committing always pops the options buffer](https://github.com/magit/magit/issues/766)
 
-### Commit popup blocks other operation
+### Commit mechanism blocks other operation
 
 This will be fixed. But we won't restore toggling between `--amend`/new commit while editing the message. Doing that makes very little sense.
+
+* [827 - git-commit-mode prevents magit from running any other git operations in any repo](https://github.com/magit/magit/issues/827)
 
 ### Commit popup key bindings
 
