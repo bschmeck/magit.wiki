@@ -1,9 +1,8 @@
-* [830 - I am VERY SORRY to have caused this breakage and I am taking full responsibility](https://github.com/magit/magit/issues/830)
-
 ### Commit mode and emacsclient
 
 Magit recently switched to [git-commit-mode](https://github.com/magit/git-modes) to edit commit messages. This caused a few problems with emacsclient and these issues are being investigated:
 
+* [830 - I am VERY SORRY to have caused this breakage and I am taking full responsibility](https://github.com/magit/magit/issues/830)
 * [805 - Magit cannot access Emacs server on Windows](https://github.com/magit/magit/issues/805)
 * In progress [801 - magit-commit-internal still has serious quirks](https://github.com/magit/magit/issues/801)
 * In progress [771 - Window management is awkward](https://github.com/magit/magit/issues/771)
