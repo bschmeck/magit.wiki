@@ -1,6 +1,6 @@
 ### There should be a new release
 
-Definitely, soon. But the issues in the following milestones have to be addressed first: [a](https://github.com/magit/magit/issues?milestone=5&state=open), [b](https://github.com/magit/magit/issues?milestone=10&state=open). We are will enter feature freeze soonish.
+Definitely, soon. But the issues in the following milestones have to be addressed first: [a](https://github.com/magit/magit/issues?milestone=5&state=open), [b](https://github.com/magit/magit/issues?milestone=10&state=open). We will enter feature freeze soonish.
 
 ### Commit mode and emacsclient
 
