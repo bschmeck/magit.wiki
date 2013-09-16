@@ -42,7 +42,7 @@ This will be fixed. Doing so involves addressing the oldest open issue, and ther
 
 ### Toggling `--amend` on and off while editing message is no longer possible
 
-This change will not be reverted. It makes little sense to that while editing the commit message. On reason for that is that one doesn't get the old message when turning on amending while already in the message buffer.
+This change will not be reverted. It makes little sense to do that while editing the commit message. One reason for that is that one doesn't get the old message when turning on amending while already in the message buffer.
 
 Also doing so is actually impossible with the new commit workflow. `--amend` now has to be toggled in the commit popup or using a prefix argument to `magit-commit`.
 
