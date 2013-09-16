@@ -48,11 +48,6 @@ Also doing so is actually impossible with the new commit workflow. `--amend` now
 
 ### Commit popup key bindings
 
-Unfortunately some bad key bindings were chosen in the key popup. `-a` was used to mean `--amend` but for consistency with git `-a` should mean `--all`. We are fixing this in two steps to avoid tears when someone presses `-a` and means `--amend` and not `--all`. The move has been completed
+Unfortunately some bad key bindings were chosen in the key popup. `-a` was used to mean `--amend` but for consistency with git `-a` should mean `--all`. To avoid tears when someone presses `-a` and means `--amend` and not `--all` we have fixed this in two steps. The new bindings are `-r` for `--amend` and `-a` for `--all`, `-A` is unused.
 
-* we went from `-a` => `--amend`, `-A` => `--all`
-* to `-r` => `--amend`, `-a` => `--all`, `-A` unbound
-
-Also see
-
-* [783 - commit popup key bindings](https://github.com/magit/magit/issues/783)
+* fixed [783 - commit popup key bindings](https://github.com/magit/magit/issues/783)
