@@ -6,6 +6,8 @@ Definitely, soon. But the issues in the following milestones have to be addresse
 
 ## New Commit Workflow
 
+The main benefit of the new workflow is that we can avoid duplicating functionality available from git. But unfortunately it only works when Emacsclient knows how to connect to the Emacs server. Also some features of the old commit mode have not *yet* made their way to the new mode.
+
 The old workflow might be partially restored by offering `vc-git-log-edit` as an option. Nothing decided yet.
 
 * [830 - I am VERY SORRY to have caused this breakage and I am taking full responsibility](https://github.com/magit/magit/issues/830)
@@ -14,15 +16,14 @@ The old workflow might be partially restored by offering `vc-git-log-edit` as an
 
 Magit recently [switched](https://github.com/magit/magit/issues/675) from magit-log-edit-mode to [git-commit-mode](https://github.com/magit/git-modes) to edit commit messages. This caused a few problems (e.g. see [this thread](https://groups.google.com/d/msg/magit/ByE2qMC12hM/XgM5DWs0LlYJ)), and these issues are being investigated and addressed:
 
-* [830 - I am VERY SORRY to have caused this breakage and I am taking full responsibility](https://github.com/magit/magit/issues/830)
-* [805 - Magit cannot access Emacs server on Windows](https://github.com/magit/magit/issues/805)
 * In progress [801 - magit-commit-internal still has serious quirks](https://github.com/magit/magit/issues/801)
-* In progress [771 - Window management is awkward](https://github.com/magit/magit/issues/771)
+* fixed [805 - Magit cannot access Emacs server on Windows](https://github.com/magit/magit/issues/805)
+* fixed [771 - Window management is awkward](https://github.com/magit/magit/issues/771)
 * Full lists of related [open](https://github.com/magit/magit/issues?milestone=10&state=open) and [closed](https://github.com/magit/magit/issues?milestone=10&page=1&state=closed) issues.
 
 ### Commit popup
 
-The command used to initiate a commit (`c`) is now a popup like other major commands. This was done for consistency with the rest of Magit and because it is no longer possible to turn on `--amend` while editing the message.
+The command used to initiate a commit (`c`) is now a popup like other major commands. This was done for consistency with the rest of Magit and because it is no longer possible to turn on `--amend` while editing the message. Some people have initially complained about have eventually come to prefer the new way, hang in there once you have unlearned the old key bindings you might like the change too.
 
 * [766 - Committing always pops the options buffer](https://github.com/magit/magit/issues/766)
 
