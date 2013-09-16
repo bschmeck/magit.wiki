@@ -23,7 +23,7 @@ Magit recently [switched](https://github.com/magit/magit/issues/675) from magit-
 
 ### Commit popup
 
-The command used to initiate a commit (`c`) is now a popup like other major commands. This was done for consistency with the rest of Magit and because it is no longer possible to turn on `--amend` while editing the message. Some people have initially complained about have eventually come to prefer the new way, hang in there once you have unlearned the old key bindings you might like the change too.
+The command used to initiate a commit (`c`) is now a popup like other major commands. This was done for consistency with the rest of Magit and because it is no longer possible to turn on `--amend` while editing the message. Some people who have initially complained about this eventually come to prefer the new way; hang in there once you have unlearned the old key bindings you might like the change too.
 
 * [766 - Committing always pops the options buffer](https://github.com/magit/magit/issues/766)
 
