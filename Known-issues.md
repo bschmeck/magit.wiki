@@ -6,7 +6,7 @@ Definitely, soon. But the issues in the following milestones have to be addresse
 
 ## New Commit Workflow
 
-The old might be partially restored by offering `vc-git-log-edit` as an option. Nothing decided yet.
+The old workflow might be partially restored by offering `vc-git-log-edit` as an option. Nothing decided yet.
 
 * [830 - I am VERY SORRY to have caused this breakage and I am taking full responsibility](https://github.com/magit/magit/issues/830)
 
