@@ -1,4 +1,4 @@
-Also see [FAQ](https://github.com/magit/magit/wiki/FAQ) and the [list](https://github.com/magit/magit/issues?labels=&milestone=&page=1&state=open) of all outstanding issues.
+Also see the [FAQ](https://github.com/magit/magit/wiki/FAQ) and the [list](https://github.com/magit/magit/issues?labels=&milestone=&page=1&state=open) of all outstanding issues.
 
 ## There should be a new release
 
