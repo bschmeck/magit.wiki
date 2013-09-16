@@ -1,6 +1,12 @@
-### There should be a new release
+## There should be a new release
 
 Definitely, soon. But the issues in the following milestones have to be addressed first: [a](https://github.com/magit/magit/issues?milestone=5&state=open), [b](https://github.com/magit/magit/issues?milestone=10&state=open). We will enter feature freeze soonish.
+
+## New Commit Workflow
+
+The old might be partially restored by offering `vc-git-log-edit` as an option. Nothing decided yet.
+
+* [830 - I am VERY SORRY to have caused this breakage and I am taking full responsibility](https://github.com/magit/magit/issues/830)
 
 ### Commit mode and emacsclient
 
@@ -35,7 +41,7 @@ Also see
 
 * [783 - commit popup key bindings](https://github.com/magit/magit/issues/783)
 
-### Marmalade package
+## Marmalade package
 
 If you are using the development version of Emacs you have to also use the development version of Magit by either using Melpa or installing Magit from git.  This is due to an incompatible change in `delete-directory` in Emacs-bzr.
 
