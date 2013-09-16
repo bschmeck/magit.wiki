@@ -8,6 +8,3 @@ This key binding is only available inside Magit buffers.  If you have
 invoked a Magit command from elsewhere you can use <kbd>M-x
 magit-display-process RET</kbd>
 
-## I am using non-ascii filenames and something doesn't work.
-
-TODO write me
