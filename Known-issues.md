@@ -1,3 +1,7 @@
+### There should be a new release
+
+Definitely, soon. But the issues in the following milestones have to be addressed first: [a](https://github.com/magit/magit/issues?milestone=5&state=open), [b](https://github.com/magit/magit/issues?milestone=10&state=open). We are will enter feature freeze soonish.
+
 ### Commit mode and emacsclient
 
 Magit recently [switched](https://github.com/magit/magit/issues/675) from magit-log-edit-mode to [git-commit-mode](https://github.com/magit/git-modes) to edit commit messages. This caused a few problems (e.g. see [this thread](https://groups.google.com/d/msg/magit/ByE2qMC12hM/XgM5DWs0LlYJ)), and these issues are being investigated and addressed:
