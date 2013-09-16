@@ -4,6 +4,12 @@ Also see [FAQ](https://github.com/magit/magit/wiki/FAQ).
 
 Definitely, soon. But the issues in the following milestones have to be addressed first: [a](https://github.com/magit/magit/issues?milestone=5&state=open), [b](https://github.com/magit/magit/issues?milestone=10&state=open). We will enter feature freeze soonish.
 
+### Marmalade package
+
+If you are using the development version of Emacs you have to also use the development version of Magit by either using Melpa or installing Magit from git.  This is due to an incompatible change in `delete-directory` in Emacs-bzr.
+
+* [684 - Eager macro-expansion failure: (wrong-type-argument listp 128)](https://github.com/magit/magit/issues/684)
+
 ## New Commit Workflow
 
 The main benefit of the new workflow is that we can avoid duplicating functionality available from git. But unfortunately it only works when Emacsclient knows how to connect to the Emacs server. Also some features of the old commit mode have not *yet* made their way to the new mode.
@@ -50,9 +56,3 @@ Unfortunately some bad key bindings were chosen in the key popup. `-a` was used 
 Also see
 
 * [783 - commit popup key bindings](https://github.com/magit/magit/issues/783)
-
-## Marmalade package
-
-If you are using the development version of Emacs you have to also use the development version of Magit by either using Melpa or installing Magit from git.  This is due to an incompatible change in `delete-directory` in Emacs-bzr.
-
-* [684 - Eager macro-expansion failure: (wrong-type-argument listp 128)](https://github.com/magit/magit/issues/684)
