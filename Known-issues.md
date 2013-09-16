@@ -26,11 +26,10 @@ This will be fixed. But we won't restore toggling between `--amend`/new commit w
 
 ### Commit popup key bindings
 
-Unfortunately some bad key bindings were chosen in the key popup. `-a` was used to mean `--amend` but for consistency with git `-a` should mean `--all`. We are fixing this in two steps to avoid tears when someone presses `-a` and means `--amend` and not `--all`.
+Unfortunately some bad key bindings were chosen in the key popup. `-a` was used to mean `--amend` but for consistency with git `-a` should mean `--all`. We are fixing this in two steps to avoid tears when someone presses `-a` and means `--amend` and not `--all`. The move has been completed
 
-* Original mistake: `-a` => `--amend`, `-A` => `--all`
-* Current: `-r` => `--amend`, `-A` => `--all`, `-a` unbound
-* Goal: `-r` => `--amend`, `-a` => `--all`, `-A` unbound
+* we went from `-a` => `--amend`, `-A` => `--all`
+* to `-r` => `--amend`, `-a` => `--all`, `-A` unbound
 
 Also see
 
