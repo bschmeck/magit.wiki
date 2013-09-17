@@ -14,3 +14,14 @@ magit-display-process RET</kbd>
 
 ## Windows
 
+### Cannot push via https
+
+For at least some people pushing to a remote repository using https fails because Git never writes the password prompt to stdout and Magit therefore cannot forward it to the user. This problem is not unique to Magit and it is unknown how to fix it.
+
+The optimal workaround is to just never push using https. If you only ever push to Github you should adjust your configuration to use ssh instead, following [these instructions](). If you are forced to use https sometimes, then you can tell Git to use a graphical popup to read the password. Unfortunately that means that all passwords are read like this, so you might want to only evaluate the following before pushing with https. If you have to do so often add this to your init file instead.
+
+```lisp
+(setenv "GIT_ASKPASS" "git-gui--askpass")
+```
+
+
