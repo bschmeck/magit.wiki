@@ -45,15 +45,3 @@ This will be fixed. Doing so involves addressing the oldest open issue, and ther
 This change will not be reverted. It makes little sense to do that while editing the commit message. One reason for that is that one doesn't get the old message when turning on amending while already in the message buffer.
 
 Also doing so is actually impossible with the new commit workflow. `--amend` now has to be toggled in the commit popup or using a prefix argument to `magit-commit`.
-
-### Commit popup key bindings
-
-Unfortunately some bad key bindings were chosen in the key popup. `-a` was used to mean `--amend` but for consistency with git `-a` should mean `--all`. To avoid tears when someone presses `-a` and means `--amend` and not `--all` we have fixed this in two steps. The new bindings are `-r` for `--amend` and `-a` for `--all`, `-A` is unused.
-
-* fixed [783 - commit popup key bindings](https://github.com/magit/magit/issues/783)
-
-### Initial point is wrong in commit buffer
-
-That isn't Magit's fault. The new commit workflow involves visiting a file so all the relevant hooks are run. You likely have some package installed that remembers point. We have a kludge that works around this for the built-in saveplace package, but we won't add similar kludges for other packages.
-
-* wontfix [31@git-modes](https://github.com/magit/git-modes/issues/31)
