@@ -20,11 +20,11 @@ The old workflow might be partially restored by offering `vc-git-log-edit` as an
 
 ### Commit mode and emacsclient
 
-Magit recently [switched](https://github.com/magit/magit/issues/675) from magit-log-edit-mode to [git-commit-mode](https://github.com/magit/git-modes) to edit commit messages. This caused a few problems (e.g. see [this thread](https://groups.google.com/d/msg/magit/ByE2qMC12hM/XgM5DWs0LlYJ)), and these issues are being investigated and addressed:
+Magit recently [switched](https://github.com/magit/magit/issues/675) from magit-log-edit-mode to [git-commit-mode](https://github.com/magit/git-modes) to edit commit messages. This caused a few problems, and these issues are being investigated and addressed.
 
 * In progress [801 - magit-commit-internal still has serious quirks](https://github.com/magit/magit/issues/801)
-* fixed [805 - Magit cannot access Emacs server on Windows](https://github.com/magit/magit/issues/805)
-* fixed [771 - Window management is awkward](https://github.com/magit/magit/issues/771)
+* **Windows** should be fixed [805 - Magit cannot access Emacs server on Windows](https://github.com/magit/magit/issues/805)
+* **OS X**
 * Full lists of related [open](https://github.com/magit/magit/issues?milestone=10&state=open) and [closed](https://github.com/magit/magit/issues?milestone=10&page=1&state=closed) issues.
 
 ### Commit popup
