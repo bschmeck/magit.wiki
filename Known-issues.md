@@ -31,7 +31,7 @@ Magit recently [switched](https://github.com/magit/magit/issues/675) from magit-
 
 That is what happens when everything else fails, it's the fallback we added as last resort, so that you can at least finish the commit.
 
-On GNU/Linux and the BSDs finding the emacsclient executable usually works without any problems. Unfortunately it is possible to install Emacs on OS X and Windows in a usable fashion without actually placing the emacs and emacsclient on `$PATH`. We have added various hacks to deal with such breakage.
+On GNU/Linux and the BSDs finding the emacsclient executable usually works without any problems. Unfortunately it is possible to install Emacs on OS X and Windows in a usable fashion without actually placing the emacs and emacsclient executables on `$PATH`. We have added various hacks to deal with such breakage.
 
 Since you are reading this, it appears we missed yet another special case. To quickly work around this locate the executable manually and set `magit-emacsclient-executable` accordingly. But please also inform as about the specifics of your installation, so that we can add a fix for other users who have installed Emacs in a similar fashion.
 
