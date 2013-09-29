@@ -25,6 +25,7 @@ Magit recently [switched](https://github.com/magit/magit/issues/675) from magit-
 * In progress [801 - magit-commit-internal still has serious quirks](https://github.com/magit/magit/issues/801)
 * **Windows** should be fixed [805 - Magit cannot access Emacs server on Windows](https://github.com/magit/magit/issues/805)
 * **OS X** mostly fixed [862 - New Magit Commit mode is opening new instance of Emacs to write commit message in OS X/Emacs](https://github.com/magit/magit/issues/862#issuecomment-25313664)
+* **Linux, BSD** Congratulations: you are using a package manager that ensures the integrity of your installation, problems are unlikely :-)
 * Full lists of related [open](https://github.com/magit/magit/issues?milestone=10&state=open) and [closed](https://github.com/magit/magit/issues?milestone=10&page=1&state=closed) issues.
 
 ### Creating a commit opens a new Emacs instance
