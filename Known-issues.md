@@ -54,3 +54,14 @@ This will be fixed. Doing so involves addressing the oldest open issue, and ther
 This change will not be reverted. It makes little sense to do that while editing the commit message. One reason for that is that one doesn't get the old message when turning on amending while already in the message buffer.
 
 Also doing so is actually impossible with the new commit workflow. `--amend` now has to be toggled in the commit popup or using a prefix argument to `magit-commit`.
+
+### Recently removed options
+
+#### Option `magit-status-insert-tags-line`
+
+This option is no longer required. To disable showing the tags in the status buffer remove hook function `magit-insert-status-tags-line` from hook variable `magit-status-insert-sections-hook`, either using the Custom interface, or by adding this to you init file:
+
+```lisp
+(remove-hook 'magit-status-insert-sections-hook
+             'magit-insert-status-tags-line)
+```
