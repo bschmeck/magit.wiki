@@ -65,3 +65,5 @@ This option is no longer required. To disable showing the tags in the status buf
 (remove-hook 'magit-status-insert-sections-hook
              'magit-insert-status-tags-line)
 ```
+
+Ps: You may also reorder the functions on this hook to change the order of sections in the status buffer.
