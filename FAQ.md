@@ -18,7 +18,7 @@ That is because `point` is not "window local".  When one switches to a buffer th
 
 ### What can I do about poor performance?
 
-Magit has a few issues that can make it slow in big or unusual repositories. We are slowly working such issues, but there are also a few things that you can to do without any code having to change:
+Magit has a few issues that can make it slow in big or unusual repositories. We are slowly (no pun intended) on working such issues, but there are also a few things that you can to do without any code having to change:
 
 * Setup proper `.gitignore` rules. See [this](https://github.com/magit/magit/issues/670#issuecomment-25455677) (and the other comments in that issue).
 * (I just started with this list, but I am sure there is more.)
