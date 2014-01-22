@@ -1,4 +1,4 @@
-Also see [Known Issues](https://github.com/magit/magit/wiki/Known-issues)
+Also see [Known Issues](https://github.com/magit/magit/wiki/Known-issues) ![Straight from the 90s a gif that seems to be useful after all. Every week 70 people visit FAQ, while only 20 visit Known Issues.](look.gif)
 
 ## Common
 
