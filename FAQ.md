@@ -2,6 +2,10 @@ Also see [Known Issues](https://github.com/magit/magit/wiki/Known-issues) ![Stra
 
 ## Common
 
+### Is it the 90s again?
+
+No, but less than a third of the users who visit this page also visit [Known Issues](https://github.com/magit/magit/wiki/Known-issues), which actually is more useful at this point.
+
 ### How do I get raw error messages from git?
 
 If a command goes wrong, you can hit <kbd>$</kbd> to access the git
