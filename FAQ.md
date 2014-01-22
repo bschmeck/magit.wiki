@@ -4,7 +4,7 @@ Also see [Known Issues](https://github.com/magit/magit/wiki/Known-issues) ![Stra
 
 ### Is it the 90s again?
 
-No, but less than a third of the users who visit this page also visit [Known Issues](https://github.com/magit/magit/wiki/Known-issues), which actually is more useful at this point. That calls for drastic actions.
+No, but less than a third of the users who visit this page also visit [Known Issues](https://github.com/magit/magit/wiki/Known-issues), which actually is more useful at this point. And that calls for drastic actions :-)
 
 ### How do I get raw error messages from git?
 
