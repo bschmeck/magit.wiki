@@ -43,10 +43,7 @@ The command used to initiate a commit (`c`) is now a popup like other major comm
 
 ### Commit mechanism blocks *some* other operation
 
-This will be fixed. Doing so involves addressing the oldest open issue, and there is a reason that has been open for so long. It is still possible to display a diff while editing the message but it is not possible to e.g. edit two commit messages in different repositories at the same time.
-
-* [827 - git-commit-mode prevents magit from running any other git operations in any repo](https://github.com/magit/magit/issues/827)
-* [24 - magit only supports one Git process at a time](https://github.com/magit/magit/issues/24)
+Not anymore. Update Magit.
 
 ### Toggling `--amend` on and off while editing message is no longer possible
 
