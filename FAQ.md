@@ -16,9 +16,9 @@ This key binding is only available inside Magit buffers.  If you have
 invoked a Magit command from elsewhere you can use <kbd>M-x
 magit-display-process RET</kbd>
 
-### When jumping into a file (e.g. using `RET` on a hunk) one might end up in an invisible region.
+### Jumping into a file might end up in an invisible region.
 
-Use `global-reveal-mode`. It makes sure that text around point is always visible.
+This happens when e.g. when typing <kbd>RET</kbd> on a hunk to visit the respective file at the respective position. The solution is to use `global-reveal-mode`. It makes sure that text around point is always visible.
 
 ### What can I do about poor performance?
 
