@@ -16,6 +16,10 @@ This key binding is only available inside Magit buffers.  If you have
 invoked a Magit command from elsewhere you can use <kbd>M-x
 magit-display-process RET</kbd>
 
+### When jumping into a file (e.g. using `RET` on a hunk) one might end up in an invisible region.
+
+Use `global-reveal-mode`. It makes sure that text around point is always visible.
+
 ### What can I do about poor performance?
 
 Magit has a few issues that can make it slow in big or unusual repositories. We are slowly (no pun intended) working on such issues, but there are also a few things that you can do without any code having to change:
