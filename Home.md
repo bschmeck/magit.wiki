@@ -1,7 +1,3 @@
-This wiki can be edited by anybody - including yourself.
-
-## Documentation
-
 * [Introduction](https://github.com/magit/magit/blob/master/README.md#its-magit--an-emacs-mode-for-git)
 * [Installation Instructions](https://github.com/magit/magit/blob/master/README.md#installation)
 * [User Manual](http://magit.github.io/magit/magit.html)
