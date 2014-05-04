@@ -1,5 +1,3 @@
-**Welcome to the Magit wiki!**
-
 This wiki can be edited by anybody - including yourself.
 
 ## Documentation
