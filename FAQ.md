@@ -1,45 +1,164 @@
-Also see [Known Issues](https://github.com/magit/magit/wiki/Known-issues) ![Straight from the 90s a gif that seems to be useful after all. Every week 70 people visit FAQ, while only 20 visit Known Issues.](look.gif)
+* [I am having problems committing](#i-am-having-problems-committing)
+* [Why is there no recent release?](#why-is-there-no-recent-release)
+* [Which version should I install?](#which-version-should-i-install)
+* [How can I show Git's output?](#how-can-i-show-gits-output)
+* [What can I do about poor performance?](#what-can-i-do-about-poor-performance)
+* [(Windows) Cannot push via https](#windows-cannot-push-via-https)
 
-## Common
+### I am having problems committing
 
-### Is it the 90s again?
+That likely means that Magit is having problems finding an appropriate
+emacsclient executable.  See [this](https://github.com/magit/magit/wiki/Emacsclient).
 
-No, but less than a third of the users who visit this page also visit [Known Issues](https://github.com/magit/magit/wiki/Known-issues), which actually is more useful at this point. And that calls for drastic actions :-)
+### Why is there no recent release?
 
-### How do I get raw error messages from git?
+The reason I am not making a release right now, even though the last
+release is 18 months old, is that currently no releasable version
+exists.  No release should be made from the `master` branch, because
+it contains many deficits already fixed on `next`.  No release should
+be made from the `next` branch because it contains unfinished features.
 
-If a command goes wrong, you can hit <kbd>$</kbd> to access the git
-process buffer.  There, the entire trace for the latest operation is
-available.
+Also see issue [#1220](https://github.com/magit/magit/issues/1220).
 
-This key binding is only available inside Magit buffers.  If you have
-invoked a Magit command from elsewhere you can use <kbd>M-x
-magit-display-process RET</kbd>
+Once I have released `2.1.0`, I will start making much more frequent
+releases.  By the way, there will be no `2.0.0` release; we are
+switching to a versioning scheme inspired by that of Emacs.
 
-### Jumping into a file might ends up in an invisible region.
+### Which version should I install?
 
-This happens when e.g. when typing <kbd>RET</kbd> on a hunk to visit the respective file at the respective position. The solution is to use `global-reveal-mode`. It makes sure that text around point is always visible.
+Different versions of Magit are available from different Elpa archive.
+**Currently** the following versions are available from these
+repositories:
+
+* [Melpa](http://melpa.milkbox.net) features a snapshot of the
+  `master` branch.  No new development currently happens on this
+  branch, so this is not truly bleeding edge.
+* [Melpa-Stable](http://hiddencameras.milkbox.net) also features a
+  snapshot of the `master` branch.  The version is the same as that in
+  regular Melpa, but the name is different, e.g. `90140615` instead of
+  `20140609.810`.  This scheme was chosen so that users would not have
+  to fiddle with "pinning packages to a specific archive".
+* [Marmalade](http://marmalade-repo.org) features the last actual
+  release, `1.2.1`. This release is identical to `1.2.0`, released in
+  2012, with the exception of a single commit.  So it's pretty old.
+
+Once `2.1.0` is released, `Melpa-Stable` and `Marmalade` will always
+feature the latest (bugfix or feature) release, while `Melpa` will
+once more feature a bleeding edge development snapshot, not
+recommended for casual users.
+
+So then, which version should I use?
+
+* If you are currently still using `1.2.*` then you might as well keep
+  using that until `2.1.0` is releases.
+* If you are getting Magit from the `Melpa` archive you might want to
+  consider switching to `Melpa-Stable`.  But since many other packages
+  are not yet available from there, you might want to delay that until
+  `2.1.0` is released.  But once that does happen, you should switch,
+  because the version from `Melpa` will then once more be a bleeding
+  edge snapshot.
+* If you think Magit would be so much better if only <some feature>
+  were implemented, you should use the `next` branch.  The changes are
+  there that I agree and have already implemented it - on `next`.  To
+  do so you have to clone the `magit/git-modes` and `magit/magit`
+  repositories, checkout the `next` branches and run `make`.  You might
+  want to see issue [#1220](https://github.com/magit/magit/issues/1220)
+  first.
+
+### How can I show Git's output?
+
+To show the output of recently run Git commands press <kbd>$</kbd>
+(or, if that isn't available, <kbd>M-x magit-process-buffer</kbd>).
+This will show a buffer containing a section per Git invocation; as
+always press <kbd>TAB</kbd> to expand or collapse them.
 
 ### What can I do about poor performance?
 
-Magit has a few issues that can make it slow in big or unusual repositories. We are slowly (no pun intended) working on such issues, but there are also a few things that you can do without any code having to change:
+There are a few things you can do to improve Magit's performance:
 
-* Setup proper `.gitignore` rules. See [this](https://github.com/magit/magit/issues/670#issuecomment-25455677) (and the other comments in that issue).
-* On windows using `git.exe` instead of `git.cmd` and generally optimizing PATH, has been [reported](http://stackoverflow.com/questions/16884377/magit-is-very-slow-when-committing-on-windows) to result in a big speed up. 
-* (I just started with this list, but I am sure there is more.)
+* Make sure all libraries are byte-compiled.  Thinking "package.el
+  takes care of this" isn't the same as "making sure".
+* Tell Git to ignore files not only by extension but, (also) by
+  location.  E.g. if all generated files go into a dedicated
+  directory, then ignoring that complete directory.  Git then doesn't
+  have to individually check every single file in that directory.
+* Disable optional diff refinements (see below).
 
-## Windows
+The following performance improvements are automatically used:
 
-### Cannot push via https
+* Call Git as `git -c core.preloadindex=true COMMAND ...`.  This
+  really ought to be the default but still isn't.
+* On Windows make sure `git.exe` is used, because `git.cmd` performs
+  so poorly.  Also use the full path to the executable.
 
-For at least some people pushing to a remote repository using https fails because Git never writes the password prompt to stdout and Magit therefore cannot forward it to the user. This problem is not unique to Magit and it is unknown how to fix it.
+One (known) Git performance issue exists, which we cannot easily work
+around:
 
-The optimal workaround is to just never push using https. If you only ever push to Github you should adjust your configuration to use ssh instead, following [these instructions](https://help.github.com/articles/working-with-ssh-key-passphrases#platform-windows). If you are forced to use https sometimes, then you can tell Git to use a graphical popup to read the password. Unfortunately that means that all passwords are read like this, so you might want to only evaluate the following before pushing with https. If you have to do so often add this to your init file instead.
+* When showing logs, Magit limits the number of commits initially
+  shown.  When using `--graph` this unfortunately does not have the
+  desired effect for large histories.  Junio [on git@list](http://www.spinics.net/lists/git/msg232230.html):
+  "--graph wants to compute the whole history and the max-count only
+  affects the output phase after --graph does its computation".
+
+There are two ways to fix that: (a) fix it in Git (b) draw (prettier)
+graphs without the help of Git.  At least (b) has to wait until after
+the next Magit release.
+
+A few outstanding issues exist where Magit actually is to be blamed,
+at least partially.  I intend to deal with at least some of these
+issues before `2.1.0` is released.
+
+* Some performance improvements exist in the `next` branch, which
+  haven't made it into `master` (and therefor the Elpa packages) yet.
+* Whenever "something changes" Magit "refreshes" the Magit-Status
+  buffer and the current Magit buffer by recreating them from scratch.
+  This is a old design decision which we couldn't depart from easily.
+  And it has its benefits, most importantly it's *much* simpler and
+  less errorprone to do it this way, than to only refreshing "what
+  actually has changed" (that would basically be a huge collection of
+  special cases).  So for now at least, we don't avoid recreating
+  buffer contents and instead focus on making doing so faster.
+* Magit-Blame mode insists on blaming complete files, synchronously.
+  This can be improved by only blaming the visible portion and/or
+  blaming asynchronously.  This will likley be addressed in `2.1.0`.
+* Diffs are also parsed synchronously.  Except for rather large diffs
+  the *basic* parsing should actually not cause annoying delays.  This
+  could be further improved by parsing asynchronously, but that has to
+  wait until after `2.1.0`.
+* The sometimes considerable delays when showing diffs, are, for the
+  most part, caused by additional and *optional* refinements.
+
+Setting the following variable to nil disables optional and
+potentially costly diff refinements.  If these features do more harm
+than good by causing annoying delays, then you should disable them.
+
+* `magit-highlight-whitespace`
+* `magit-highlight-trailing-whitespace`
+* `magit-highlight-indentation`
+* `magit-diff-refine-hunk`
+
+### (Windows) Cannot push via https
+
+For at least some people pushing to a remote repository using https
+fails because Git never writes the password prompt to stdout and Magit
+therefore cannot forward it to the user.  This problem is not unique
+to Magit and it is unknown how to fix it.
+
+One workaround is to just never push using https. If you only ever
+push to Github you should adjust your configuration to use ssh
+instead, following [these instructions](https://help.github.com/articles/working-with-ssh-key-passphrases#platform-windows). If
+you are forced to use https sometimes, then you can tell Git to use a
+graphical popup to read the password. Unfortunately that means that
+all passwords are read like this, so you might want to only evaluate
+the following before pushing with https. If you have to do so often
+add this to your init file instead.
 
 ```lisp
 (setenv "GIT_ASKPASS" "git-gui--askpass")
 ```
 
-You might also want to try [Password caching](https://help.github.com/articles/set-up-git#password-caching) and [Using SSH over the HTTPS port](https://help.github.com/articles/using-ssh-over-the-https-port). Please let as know if one of these options works for you, so that we can update this point.
+You might also want to try [Password caching](https://help.github.com/articles/set-up-git#password-caching) and [Using SSH over the HTTPS port](https://help.github.com/articles/using-ssh-over-the-https-port).
+Please let as know if one of these options works for you, so that we
+can update this point.
 
 
