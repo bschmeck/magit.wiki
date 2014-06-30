@@ -4,7 +4,7 @@ Magit uses the Emacsclient when editing commit messages.  More
 precisely Magit calls `git commit` without any other arguments,
 effectively telling Git to "create a commit message template, and
 then open that in the editor specified by the environment variable
-`$GIT_EDITOR`.  The `$GIT_EDITOR` can be any reasonable editor, e.g.
+`$GIT_EDITOR`".  The `$GIT_EDITOR` can be any reasonable editor, e.g.
 `emacs` but Magit arranges for an Emacsclient executable to be used.
 In other words Magit makes sure "Git knows how to call home".
 
