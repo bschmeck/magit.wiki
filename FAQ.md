@@ -32,12 +32,12 @@ repositories:
 
 * [Melpa](http://melpa.milkbox.net) features a snapshot of the
   `master` branch.  No new development currently happens on this
-  branch, so this is not truly bleeding edge.
+  branch, so this is not bleeding edge, at all.
 * [Melpa-Stable](http://hiddencameras.milkbox.net) also features a
-  snapshot of the `master` branch.  The version is the same as that in
-  regular Melpa, but the name is different, e.g. `90140615` instead of
-  `20140609.810`.  This scheme was chosen so that users would not have
-  to fiddle with "pinning packages to a specific archive".
+  snapshot of the `master` branch.  The "version' is the same as that
+  in regular Melpa, but the name is different, e.g. `90140615` instead
+  of `20140609.810`.  This scheme was chosen so that users would not
+  have to fiddle with "pinning packages to a specific archive".
 * [Marmalade](http://marmalade-repo.org) features the last actual
   release, `1.2.1`. This release is identical to `1.2.0`, released in
   2012, with the exception of a single commit.  So it's pretty old.
@@ -58,7 +58,7 @@ So then, which version should I use?
   because the version from `Melpa` will then once more be a bleeding
   edge snapshot.
 * If you think Magit would be so much better if only <some feature>
-  were implemented, you should use the `next` branch.  The changes are
+  were implemented, you should use the `next` branch.  The chances are
   there that I agree and have already implemented it - on `next`.  To
   do so you have to clone the `magit/git-modes` and `magit/magit`
   repositories, checkout the `next` branches and run `make`.  You might
