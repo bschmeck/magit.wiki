@@ -1,5 +1,5 @@
-* [Introduction](https://github.com/magit/magit/blob/master/README.md#its-magit--an-emacs-mode-for-git)
-* [Installation Instructions](https://github.com/magit/magit/blob/master/README.md#installation)
+* [Introduction](https://github.com/magit/magit)
+* [Installation Instructions](https://github.com/magit/magit#installation)
 * [User Manual](http://magit.github.io/magit/magit.html)
 * **[FAQ](https://github.com/magit/magit/wiki/FAQ)**
 * [Homepage](http://magit.github.com/magit)
