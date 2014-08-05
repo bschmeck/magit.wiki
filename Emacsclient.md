@@ -64,7 +64,8 @@ post the output in the [support thread](https://github.com/magit/magit/issues/14
           (format "git:          %s  (%s)\n"
                   magit-git-executable
                   (nth 2 (split-string
-                          (car (process-lines magit-git-executable "version")))))
+                          (car (process-lines magit-git-executable
+                                              "version")))))
           (format "emacs:        %s  (%s)\n"
                   (expand-file-name invocation-name invocation-directory)
                   emacs-version)
