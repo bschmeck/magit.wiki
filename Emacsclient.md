@@ -58,7 +58,13 @@ post the output in the [support thread](https://github.com/magit/magit/issues/14
 (with-current-buffer (get-buffer-create "*debug-emacsclient*")
   (pop-to-buffer (current-buffer))
   (erase-buffer)
-  (insert (format "system-type:  %s\n" system-type)
+  (insert (format "system:\n")
+          (format "  server-running-p:  %s\n" (server-running-p))
+          (format "  system-type:                   %s\n" system-type)
+          (format "  system-configuration:          %s\n"
+                  system-configuration)
+          (format "  system-configuration-options:  %s\n"
+                  system-configuration-options)
           (format "magit:        %s  (%s)\n"
           (locate-library "magit.el") (magit-version))
           (format "git:          %s  (%s)\n"
