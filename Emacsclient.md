@@ -111,8 +111,10 @@ post the output in the [support thread](https://github.com/magit/magit/issues/14
           (push fixup path))))
     (setq path (delete-dups path))
     (dolist (dir path)
-      (insert (format "    %s\n" dir))
-      (dolist (exec (directory-files dir nil "emacsclient"))
-        (insert (format "      %s (%s)\n" exec
-        (ignore-errors (magit-emacsclient-version exec))))))))
+      (insert (format "    %s (%s)\n" dir (car (file-attributes dir))))
+      (when (file-directory-p dir)
+        (dolist (exec (directory-files dir nil "emacsclient"))
+          (insert (format "      %s (%s)\n" exec
+                          (ignore-errors
+                            (magit-emacsclient-version exec))))))))
 ```
