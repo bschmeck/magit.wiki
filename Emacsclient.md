@@ -116,5 +116,5 @@ post the output in the [support thread](https://github.com/magit/magit/issues/14
         (dolist (exec (directory-files dir nil "emacsclient"))
           (insert (format "      %s (%s)\n" exec
                           (ignore-errors
-                            (magit-emacsclient-version exec))))))))
+                            (magit-emacsclient-version exec)))))))))
 ```
