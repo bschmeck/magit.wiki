@@ -4,6 +4,7 @@
 * [How can I show Git's output?](#how-can-i-show-gits-output)
 * [What can I do about poor performance?](#what-can-i-do-about-poor-performance)
 * [Can magit be used as ediff-version-control-package?](can-magit-be-used-as-ediff-version-control-package)
+* [magit-insert-diff-title: Wrong type argument: char-or-string-p, nil](magit-insert-diff-title--Wrong-type-argument--char-or-string-p-nil)
 * [(Windows) Cannot push via https](#windows-cannot-push-via-https)
 
 ### I am having problems committing
@@ -174,6 +175,13 @@ command `magit-ediff-resolve` which only shows yet-to-be resolved
 conflicts. (And yes it would probably be possible to get the best of
 both worlds, but that would be a lot of work and I am not interested
 in doing that now).
+
+### magit-insert-diff-title: Wrong type argument: char-or-string-p, nil
+
+Please unset the git variables `diff.noprefix` and `diff.mnemonicprefix`.
+On the `next` branch we deal with these variables being set, but if you
+are using the Magit version from Melpa or the `master` branch, then you
+have to make sure these aren't set.
 
 ### (Windows) Cannot push via https
 
