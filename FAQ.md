@@ -4,7 +4,7 @@
 * [How can I show Git's output?](#how-can-i-show-gits-output)
 * [What can I do about poor performance?](#what-can-i-do-about-poor-performance)
 * [Can magit be used as ediff-version-control-package?](can-magit-be-used-as-ediff-version-control-package)
-* [magit-insert-diff-title: Wrong type argument: char-or-string-p, nil](magit-insert-diff-title--Wrong-type-argument--char-or-string-p-nil)
+* [magit-insert-diff-title: Wrong type argument: char-or-string-p, nil](#magit-insert-diff-title--Wrong-type-argument--char-or-string-p-nil)
 * [(Windows) Cannot push via https](#windows-cannot-push-via-https)
 
 ### I am having problems committing
