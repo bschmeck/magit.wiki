@@ -59,7 +59,7 @@ So then, which version should I use?
   `2.1.0` is released.  But once that does happen, you should switch,
   because the version from `Melpa` will then once more be a bleeding
   edge snapshot.
-* If you think Magit would be so much better if only <some feature>
+* If you think Magit would be so much better if only [some feature]
   were implemented, you should use the `next` branch.  The chances are
   there that I agree and have already implemented it - on `next`.  To
   do so you have to clone the `magit/git-modes` and `magit/magit`
