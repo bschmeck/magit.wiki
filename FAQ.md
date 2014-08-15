@@ -153,7 +153,7 @@ they are not.  These two functions are only used by the three commands
 These commands only delegate the task of populating buffers with
 certain revisions to the "internal" functions, the equally important
 task of determining which revisions are to be compared/merged is not
-delegating.  Instead this is done without any support whatsoever, from
+delegated.  Instead this is done without any support whatsoever, from
 the version control package/system - meaning that the user has to
 enter the revisions explicitly.  Instead of implementing
 `ediff-magit-internal` we provide `magit-ediff-compare`, which handles
