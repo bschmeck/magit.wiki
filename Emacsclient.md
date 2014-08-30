@@ -58,6 +58,7 @@ post the output in the [support thread](https://github.com/magit/magit/issues/14
 (with-current-buffer (get-buffer-create "*debug-emacsclient*")
   (pop-to-buffer (current-buffer))
   (erase-buffer)
+  (require 'magit)
   (magit-with-emacsclient) ; start server
   (insert (format "system:\n")
           (format "  system-type:                   %s\n" system-type)
@@ -123,7 +124,7 @@ post the output in the [support thread](https://github.com/magit/magit/issues/14
           (insert (format "      %s (%s)\n" exec
                           (ignore-errors
                             (magit-emacsclient-version
-                             (expand-file-name exec dir)))))))))
+                             (expand-file-name exec dir))))))))))
 ```
 
-rev3
+rev4
