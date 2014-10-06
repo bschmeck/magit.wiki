@@ -25,6 +25,6 @@ What                 | Before                | After
 Branch manager       | <kbd>b v</kbd>        | <kbd>y</kbd>
 Complete log         | <kbd>l -al l</kbd>    | <kbd>l -A l</kbd>
 Toggle section       | <kbd>Tab</kbd>        | <kbd>C-Tab</kbd>
-Cycle section        | <kbd>(none)</kbd>     | <kbd>Tab</kdb>
+Cycle section        | <kbd>(none)</kbd>     | <kbd>Tab</kbd>
 Toggle section level | <kbd>M-1 to M-4</kbd> | <kbd>1-4</kbd>
 Interactive Rebase   | <kbd>E</kbd>          | <kbd>r e</kbd>
