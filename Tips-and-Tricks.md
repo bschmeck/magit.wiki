@@ -7,13 +7,11 @@ This page is dedicated to tips n' tricks.
 ### New features
 
 * commit
-  * fixup
-  * squash
-  * reword
-  * extend
+  * <kbd>c F</kdb> instant fixup
+  * <kbd>c S</kbd> instant squash
 * rebase
-  * reword
-  * edit
+  * <kbd>r w</kbd> instantly reword old commit
+  * <kbd>r s</kbd> instantly edit old commit
   * TRAMP support
 
 ### Compatibility table
