@@ -4,11 +4,27 @@ This page is dedicated to tips n' tricks.
 
 ## New magit interface (the next branch)
 
+### New features
+
+* commit
+** fixup
+** squash
+** reword
+** extend
+* rebase
+** reword
+** edit
+** TRAMP support
+
+### Compatibility table
+
 Here is a table showing the new way of doing things.
 
-What           | Before             | After
----------------|--------------------|------------------------------------
-Branch manager | <kbd>b v</kbd>     | <kbd>y</kbd>
-Complete log   | <kbd>l -al l</kbd> | <kbd>l -A l</kbd>
-Toggle section | <kbd>Tab</kbd>     | <kbd>C-Tab</kbd>
-Cycle section  | <kbd>(none)</kbd>  | <kbd>Tab</kdb>
+What                 | Before                | After
+---------------------|-----------------------|----------------------
+Branch manager       | <kbd>b v</kbd>        | <kbd>y</kbd>
+Complete log         | <kbd>l -al l</kbd>    | <kbd>l -A l</kbd>
+Toggle section       | <kbd>Tab</kbd>        | <kbd>C-Tab</kbd>
+Cycle section        | <kbd>(none)</kbd>     | <kbd>Tab</kdb>
+Toggle section level | <kbd>M-1 to M-4</kbd> | <kbd>1-4</kbd>
+Interactive Rebase   | <kbd>E</kdb>          | <kdb>r e</kdb>
