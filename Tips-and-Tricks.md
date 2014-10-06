@@ -7,14 +7,14 @@ This page is dedicated to tips n' tricks.
 ### New features
 
 * commit
-** fixup
-** squash
-** reword
-** extend
+  * fixup
+  * squash
+  * reword
+  * extend
 * rebase
-** reword
-** edit
-** TRAMP support
+  * reword
+  * edit
+  * TRAMP support
 
 ### Compatibility table
 
