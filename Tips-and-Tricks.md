@@ -7,7 +7,7 @@ This page is dedicated to tips n' tricks.
 ### New features
 
 * commit
-  * <kbd>c F</kdb> instant fixup
+  * <kbd>c F</kbd> instant fixup
   * <kbd>c S</kbd> instant squash
 * rebase
   * <kbd>r w</kbd> instantly reword old commit
