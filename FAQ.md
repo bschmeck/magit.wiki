@@ -52,7 +52,8 @@ recommended for casual users.
 So then, which version should I use?
 
 * If you are currently still using `1.2.*` then you might as well keep
-  using that until `2.1.0` is releases.
+  using that until `2.1.0` is releases. This includes a massive speedup
+  when showing diffs.
 * If you are getting Magit from the `Melpa` archive you might want to
   consider switching to `Melpa-Stable`.  But since many other packages
   are not yet available from there, you might want to delay that until
