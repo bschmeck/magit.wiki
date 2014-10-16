@@ -1,6 +1,8 @@
 * [I am having problems committing](#i-am-having-problems-committing)
 * [Why is there no recent release?](#why-is-there-no-recent-release)
+* [Is Magit in feature freeze?](#is-magit-in-feature-freeze)
 * [Which version should I install?](#which-version-should-i-install)
+* [How can I install the next version?](#how-can-i-install-the-next-version)
 * [How can I show Git's output?](#how-can-i-show-gits-output)
 * [What can I do about poor performance?](#what-can-i-do-about-poor-performance)
 * [Can magit be used as ediff-version-control-package?](can-magit-be-used-as-ediff-version-control-package)
@@ -25,6 +27,26 @@ Also see issue [#1220](https://github.com/magit/magit/issues/1220).
 Once I have released `2.1.0`, I will start making much more frequent
 releases.  By the way, there will be no `2.0.0` release; we are
 switching to a versioning scheme inspired by that of Emacs.
+
+### Is Magit in feature freeze?
+
+It's about time that `next` is merged and that a release is created.
+For that reason I am not going to implement any new features being
+proposed now, until after I have created a release.  Magit isn't in a
+complete feature freeze yet, there are certain new features that I do
+want to be part of the next release.
+
+**No *completely* new features are going to be implemented until after
+the next release.  However some "new" features are going to make it
+into the release with replace existing but broken and/or misguided
+features.**
+
+This shouldn't keep you from making feature requests, but first
+*please* check whether that feature already exists on `next` and don't
+expect it to be implemented until after the release.  For instructions
+on how to install the `next` version of Magit see
+[this](https://github.com/magit/magit/tree/next#installation) and
+[that](https://github.com/magit/magit/issues/1220).
 
 ### Which version should I install?
 
@@ -67,6 +89,11 @@ So then, which version should I use?
   repositories, checkout the `next` branches and run `make`.  You might
   want to see issue [#1220](https://github.com/magit/magit/issues/1220)
   first.
+
+### How can I install the next version?
+
+See [this](https://github.com/magit/magit/tree/next#installation) and
+[that](https://github.com/magit/magit/issues/1220).
 
 ### How can I show Git's output?
 
