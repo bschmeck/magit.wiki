@@ -167,6 +167,8 @@ than good by causing annoying delays, then you should disable them.
 * `magit-highlight-indentation`
 * `magit-diff-refine-hunk`
 
+On the next branch a backup (a stash) is created whenever you "apply" a change through Magit (stage, unstage, apply, revert, discard). In a small repository that's cheap enough, but in big repositories it's rather expensive. This can be disabled by turning of the global `magit-backup-mode`.
+
 ### Can magit be used as ediff-version-control-package?
 
 (Most of this applies to the version on the `next` branch only, which
