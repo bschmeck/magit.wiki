@@ -5,7 +5,7 @@
 * [How can I install the next version?](#how-can-i-install-the-next-version)
 * [How can I show Git's output?](#how-can-i-show-gits-output)
 * [What can I do about poor performance?](#what-can-i-do-about-poor-performance)
-* [Can magit be used as ediff-version-control-package?](can-magit-be-used-as-ediff-version-control-package)
+* [Can Magit be used as ediff-version-control-package?](can-magit-be-used-as-ediff-version-control-package)
 * [magit-insert-diff-title: Wrong type argument: char-or-string-p, nil](#magit-insert-diff-title-wrong-type-argument-char-or-string-p-nil)
 * [(Windows) Cannot push via https](#windows-cannot-push-via-https)
 
@@ -167,9 +167,13 @@ than good by causing annoying delays, then you should disable them.
 * `magit-highlight-indentation`
 * `magit-diff-refine-hunk`
 
-On the next branch a backup (a stash) is created whenever you "apply" a change through Magit (stage, unstage, apply, revert, discard). In a small repository that's cheap enough, but in big repositories it's rather expensive. This can be disabled by turning of the global `magit-backup-mode`.
+On the next branch a backup (a stash) is created whenever you "apply"
+a change through Magit (stage, unstage, apply, revert, discard). In a
+small repository that's cheap enough, but in big repositories it's
+rather expensive. This can be disabled by turning of the global
+`magit-backup-mode`.
 
-### Can magit be used as ediff-version-control-package?
+### Can Magit be used as ediff-version-control-package?
 
 (Most of this applies to the version on the `next` branch only, which
 you probably are not using yet.)
@@ -222,9 +226,9 @@ to Magit and it is unknown how to fix it.
 
 One workaround is to just never push using https. If you only ever
 push to Github you should adjust your configuration to use ssh
-instead, following [these instructions](https://help.github.com/articles/working-with-ssh-key-passphrases#platform-windows). If
-you are forced to use https sometimes, then you can tell Git to use a
-graphical popup to read the password. Unfortunately that means that
+instead, following [these instructions](https://help.github.com/articles/working-with-ssh-key-passphrases#platform-windows).
+If you are forced to use https sometimes, then you can tell Git to use
+a graphical popup to read the password. Unfortunately that means that
 all passwords are read like this, so you might want to only evaluate
 the following before pushing with https. If you have to do so often
 add this to your init file instead.
@@ -233,7 +237,8 @@ add this to your init file instead.
 (setenv "GIT_ASKPASS" "git-gui--askpass")
 ```
 
-You might also want to try [Password caching](https://help.github.com/articles/set-up-git#password-caching) and [Using SSH over the HTTPS port](https://help.github.com/articles/using-ssh-over-the-https-port).
+You might also want to try [Password caching](https://help.github.com/articles/set-up-git#password-caching)
+and [Using SSH over the HTTPS port](https://help.github.com/articles/using-ssh-over-the-https-port).
 Please let as know if one of these options works for you, so that we
 can update this point.
 
