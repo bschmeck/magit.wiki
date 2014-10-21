@@ -5,8 +5,11 @@
 * [How can I install the next version?](#how-can-i-install-the-next-version)
 * [How can I show Git's output?](#how-can-i-show-gits-output)
 * [What can I do about poor performance?](#what-can-i-do-about-poor-performance)
-* [Can Magit be used as ediff-version-control-package?](can-magit-be-used-as-ediff-version-control-package)
+* [Can Magit be used as ediff-version-control-package?](#can-magit-be-used-as-ediff-version-control-package)
+* [Diffs are not colorized and contain control characters!](#diffs-are-not-colorized-and-contain-control-characters)
+* [Expanding a file to show the diff causes it to disappear!](#expanding-a-file-to-show-the-diff-causes-it-to-disappear)
 * [magit-insert-diff-title: Wrong type argument: char-or-string-p, nil](#magit-insert-diff-title-wrong-type-argument-char-or-string-p-nil)
+* [There is no Git repository in /ssh:host:/path/to/repository](#there-is-no-git-repository-in-sshhostpathtorepository)
 * [(Windows) Cannot push via https](#windows-cannot-push-via-https)
 
 ### I am having problems committing
@@ -210,12 +213,37 @@ conflicts. (And yes it would probably be possible to get the best of
 both worlds, but that would be a lot of work and I am not interested
 in doing that now).
 
+### Diffs are not colorized and contain control characters!
+
+That likely means that you have set one of the Git variables
+`color.ui` or `color.diff` to `always`.  You should instead set it to
+`true` or `auto` (which are synonyms and the default) which causes Git
+to use colors only then writing to a terminal.
+
+### Expanding a file to show the diff causes it to disappear!
+
+When expanding a file section to show the diff for that file causes
+the section to disappear instead that usually means that one of the
+Git variables `diff.noprefix`, `diff.mnemonicprefix`, or `diff.external`
+has been set.
+
 ### magit-insert-diff-title: Wrong type argument: char-or-string-p, nil
 
-Please unset the git variables `diff.noprefix` and `diff.mnemonicprefix`.
-On the `next` branch we deal with these variables being set, but if you
-are using the Magit version from Melpa or the `master` branch, then you
-have to make sure these aren't set.
+Please unset the git variables `diff.noprefix` and
+`diff.mnemonicprefix`.  If you only want to do that inside Magit use
+then append e.g. `("-c" "diff.noprefix=")` to
+`magit-git-standard-options`.  On the `next` branch we deal with the
+first two variables being set
+
+### There is no Git repository in /ssh:host:/path/to/repository
+
+Magit requires at least version `1.7.2.5`.  When connecting to a
+remote machine using Tramp it requires that same version on that
+remote.
+
+There are others reasons why Magit/Git might think that there is
+no repository where there actually is one, but when this is being
+reported then it's usually the above.
 
 ### (Windows) Cannot push via https
 
