@@ -11,6 +11,7 @@
 * [magit-insert-diff-title: Wrong type argument: char-or-string-p, nil](#magit-insert-diff-title-wrong-type-argument-char-or-string-p-nil)
 * [There is no Git repository in /ssh:host:/path/to/repository](#there-is-no-git-repository-in-sshhostpathtorepository)
 * [(Windows) Cannot push via https](#windows-cannot-push-via-https)
+* [(Windows) Cannot push with ssh passphrase](#windows-cannot-push-with-ssh-passphrase)
 
 ### I am having problems committing
 
