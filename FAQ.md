@@ -254,7 +254,7 @@ to Magit and it is unknown how to fix it.
 
 One workaround is to just never push using https. If you only ever
 push to Github you should adjust your configuration to use ssh
-instead, following [these instructions](https://help.github.com/articles/working-with-ssh-key-passphrases#platform-windows).
+instead, following [these instructions][sshp].
 If you are forced to use https sometimes, then you can tell Git to use
 a graphical popup to read the password. Unfortunately that means that
 all passwords are read like this, so you might want to only evaluate
@@ -270,4 +270,14 @@ and [Using SSH over the HTTPS port](https://help.github.com/articles/using-ssh-o
 Please let as know if one of these options works for you, so that we
 can update this point.
 
+### (Windows) Cannot push with ssh passphrase
 
+Github's "[Working with SSH key passphrases][sshp]" doesn't cover using `ssh-agent` from native Windows processes (eg Emacs). Add the following lines to Github's `agent_start` function:
+```sh
+sed -rn 's/^([^=]+)=([^;]+);.*/set \1=\2/p' "$env" > "$env".cmd
+sed -rn 's/^([^=]+)=([^;]+);.*/(setenv "\1" "\2")/p' "$env" > "$env".el
+```
+
+Start git bash to enable ssh-agent and load your passphrases. Now you can run `%HOME%\.ssh\agent.env.cmd` from a regular Windows cmd.exe or `(load-file "~/.ssh/agent.env.el")` from Emacs to benefit from ssh-agent.
+
+[sshp]: https://help.github.com/articles/working-with-ssh-key-passphrases#platform-windows
