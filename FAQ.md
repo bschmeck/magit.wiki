@@ -279,6 +279,6 @@ sed -rn 's/^([^=]+)=([^;]+);.*/set \1=\2/p' "$env" > "$env".cmd
 sed -rn 's/^([^=]+)=([^;]+);.*/(setenv "\1" "\2")/p' "$env" > "$env".el
 ```
 
-Start git bash to enable ssh-agent and load your passphrases. Now you can run `%HOME%\.ssh\agent.env.cmd` from a regular Windows cmd.exe or `(load-file "~/.ssh/agent.env.el")` from Emacs to benefit from ssh-agent.
+Now you can run `%HOME%\.ssh\agent.env.cmd` from a regular Windows cmd.exe or `(load-file "~/.ssh/agent.env.el")` from Emacs to access ssh-agent loaded keys. Note: **you must start ssh-agent first** (you may close the git bash window after, ssh-agent continues to run).
 
 [sshp]: https://help.github.com/articles/working-with-ssh-key-passphrases#platform-windows
