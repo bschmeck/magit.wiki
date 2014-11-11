@@ -33,8 +33,8 @@ Interactive Rebase   | <kbd>E</kbd>          | <kbd>r e</kbd>
 
 ### Allow showing status buffer instead while using ido to open a file
 
-#1533
+https://github.com/magit/magit/issues/1533
 
 ### Jump to any open Magit buffer using ido
 
-#1532
+https://github.com/magit/magit/issues/1532
