@@ -26,3 +26,15 @@ Complete log         | <kbd>l -al l</kbd>    | <kbd>l -A l</kbd>
 Toggle section       | <kbd>Tab</kbd>        | <kbd>C-Tab</kbd>
 Cycle section levels | <kbd>(none)</kbd>     | <kbd>Tab</kbd>
 Interactive Rebase   | <kbd>E</kbd>          | <kbd>r e</kbd>
+
+### Useful code snippets
+
+(TODO improve these a bit and directly include the code here)
+
+### Allow showing status buffer instead while using ido to open a file
+
+#1533
+
+### Jump to any open Magit buffer using ido
+
+#1532
