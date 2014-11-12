@@ -210,9 +210,7 @@ conflicts, in which case you *can* use these commands, which then use
 `ediff-vc-merge-internal`.  So we don't actually have to implement
 `ediff-magit-merge-internal`.  Instead we provide the more useful
 command `magit-ediff-resolve` which only shows yet-to-be resolved
-conflicts. (And yes it would probably be possible to get the best of
-both worlds, but that would be a lot of work and I am not interested
-in doing that now).
+conflicts.
 
 ### Diffs are not colorized and contain control characters!
 
