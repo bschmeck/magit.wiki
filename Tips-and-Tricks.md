@@ -27,7 +27,7 @@ Toggle section       | <kbd>Tab</kbd>        | <kbd>C-Tab</kbd>
 Cycle section levels | <kbd>(none)</kbd>     | <kbd>Tab</kbd>
 Interactive Rebase   | <kbd>E</kbd>          | <kbd>r e</kbd>
 
-### Useful code snippets
+## Useful code snippets
 
 (TODO improve these a bit and directly include the code here)
 
