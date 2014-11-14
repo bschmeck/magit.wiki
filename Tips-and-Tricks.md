@@ -26,6 +26,7 @@ Complete log         | <kbd>l -al l</kbd>    | <kbd>l -A l</kbd>
 Toggle section       | <kbd>Tab</kbd>        | <kbd>C-Tab</kbd>
 Cycle section levels | <kbd>(none)</kbd>     | <kbd>Tab</kbd>
 Interactive Rebase   | <kbd>E</kbd>          | <kbd>r e</kbd>
+Ediff                | <kbd>e</kbd>          | <kbd>M-e</kbd>
 
 ## Useful code snippets
 
