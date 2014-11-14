@@ -22,7 +22,7 @@ What                 | Before                | After
 ---------------------|-----------------------|----------------------
 Branch manager       | <kbd>b v</kbd>        | <kbd>y</kbd>
 Remote manager       | <kbd>M v</kbd>        | <kbd>M</kbd>
-Complete log         | <kbd>l -al l</kbd>    | <kbd>l -A l</kbd>
+Complete log         | <kbd>l -al l</kbd>    | <kbd>l -a l</kbd>
 Toggle section       | <kbd>Tab</kbd>        | <kbd>C-Tab</kbd>
 Cycle section levels | <kbd>(none)</kbd>     | <kbd>Tab</kbd>
 Interactive Rebase   | <kbd>E</kbd>          | <kbd>r e</kbd>
