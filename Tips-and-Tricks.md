@@ -4,6 +4,11 @@ This page is dedicated to tips n' tricks.
 
 ## New magit interface (the next branch)
 
+Unlike what I have heard people suggest elsewhere this is **not** a
+fairly complete list of new features.  That list will be much much
+longer once I have written it.  This just a list of some new features
+that someone though to be worth to mention here.
+
 ### New features
 
 * commit
@@ -27,6 +32,10 @@ Toggle section       | <kbd>Tab</kbd>        | <kbd>C-Tab</kbd>
 Cycle section levels | <kbd>(none)</kbd>     | <kbd>Tab</kbd>
 Interactive Rebase   | <kbd>E</kbd>          | <kbd>r e</kbd>
 Ediff                | <kbd>e</kbd>          | <kbd>M-e</kbd>
+
+### History manipulation workflows
+
+See [History Manipulation](https://github.com/magit/magit/wiki/History-Manipulation).
 
 ## Useful code snippets
 
