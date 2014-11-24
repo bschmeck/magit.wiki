@@ -52,4 +52,4 @@ double check.  Then restart Emacs and try again.
 
 If that doesn't help, then put [this script](https://gist.github.com/tarsius/3ab613a7b1182611b396)
 in an Emacs buffer put the cursor after the last parenthesis and type `C-x C-e`.  Then
-post the output in the [support thread](https://github.com/magit/magit/issues/1405).
+open a new issue.
