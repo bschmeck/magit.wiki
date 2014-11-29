@@ -1,7 +1,39 @@
-* [I am having problems committing](#i-am-having-problems-committing)
-* [Why is there no recent release?](#why-is-there-no-recent-release)
-* [Is Magit in feature freeze?](#is-magit-in-feature-freeze)
+## Breaking News
+
+### Feature Freeze
+
+Magit is now in feature freeze,
+see [CONTRIBUTING](https://github.com/magit/magit/CONTRIBUTING.md)
+for more information.
+
+### Roadmap toward 2.1.0
+
+See [Roadmap toward 2.1.0](https://github.com/magit/magit/issues/1645).
+
+### Don't complain about how old the last release is
+
+This is not the time to complain about the fact that there has not
+been a major release in over two years.  I do agree that it would have
+been better to create a few minor or even major releases along the way.
+It's obvious in hintsight, but this is the first ever popular software
+that I maintain, so cut me some slack.
+
+While I have said this many times before and so far have been wrong
+about it every single time, I still do think that the next stable
+release is now actually something that is going to happen soon.
+
+This FAQ used to discuss this in more detail but since that did not
+keep certain users from complaining, telling me about best practices,
+and accusing me of making excuses; I have now reduced this to the
+above request.
+
+Also see [Which version should I install?](#which-version-should-i-install)
+below.
+
+## FAQ
+
 * [Which version should I install?](#which-version-should-i-install)
+* [I am having problems committing!](#i-am-having-problems-committing)
 * [How can I install the next version?](#how-can-i-install-the-next-version)
 * [How can I show Git's output?](#how-can-i-show-gits-output)
 * [What can I do about poor performance?](#what-can-i-do-about-poor-performance)
@@ -13,86 +45,30 @@
 * [(Windows) Cannot push via https](#windows-cannot-push-via-https)
 * [(Windows) Cannot push with ssh passphrase](#windows-cannot-push-with-ssh-passphrase)
 
-### I am having problems committing
+### Which version should I install?
+
+If you are new to Magit I strongly recommend that you install it from
+[Melpa](http://melpa.milkbox.net), this gives you the version from the
+`master` branch.  Do *not* install it from
+[Marmalade](http://marmalade-repo.org) as that version is very old.
+
+If you are currently using `1.2.*` (e.g. from Marmalade), then keep
+doing so.  This release differs considerable from the version from
+Melpa (resp. the `master` branch), and if you do update then this will
+take some time to get used to.  The next release (`2.1.0`) is not far
+away anymore and it will again differ considerably from what the Melpa
+version.  So if you update to Melpa now then you have to adjust your
+workflow twice.  If, and only if, you don't mind having to so (or at
+least are not going to complain about it) then you should consider
+using the version from Melpa now.
+
+Finally if, and only if, you are a Git and Emacs expert, and don't
+mind beta testing, then install from the `next` branch.
+
+### I am having problems committing!
 
 That likely means that Magit is having problems finding an appropriate
 emacsclient executable.  See [this](https://github.com/magit/magit/wiki/Emacsclient).
-
-### Why is there no recent release?
-
-The reason I am not making a release right now, even though the last
-release is 18 months old, is that currently no releasable version
-exists.  No release should be made from the `master` branch, because
-it contains many deficits already fixed on `next`.  No release should
-be made from the `next` branch because it contains unfinished features.
-
-Also see issue [#1220](https://github.com/magit/magit/issues/1220).
-
-Once I have released `2.1.0`, I will start making much more frequent
-releases.  By the way, there will be no `2.0.0` release; we are
-switching to a versioning scheme inspired by that of Emacs.
-
-### Is Magit in feature freeze?
-
-It's about time that `next` is merged and that a release is created.
-For that reason I am not going to implement any new features being
-proposed now, until after I have created a release.  Magit isn't in a
-complete feature freeze yet, there are certain new features that I do
-want to be part of the next release.
-
-**No *completely* new features are going to be implemented until after
-the next release.  However some "new" features are going to make it
-into the release with replace existing but broken and/or misguided
-features.**
-
-This shouldn't keep you from making feature requests, but first
-*please* check whether that feature already exists on `next` and don't
-expect it to be implemented until after the release.  For instructions
-on how to install the `next` version of Magit see
-[this](https://github.com/magit/magit/tree/next#installation) and
-[that](https://github.com/magit/magit/issues/1220).
-
-### Which version should I install?
-
-Different versions of Magit are available from different Elpa archive.
-**Currently** the following versions are available from these
-repositories:
-
-* [Melpa](http://melpa.milkbox.net) features a snapshot of the
-  `master` branch.  No new development currently happens on this
-  branch, so this is not bleeding edge, at all.
-* [Melpa-Stable](http://hiddencameras.milkbox.net) also features a
-  snapshot of the `master` branch.  The "version' is the same as that
-  in regular Melpa, but the name is different, e.g. `90140615` instead
-  of `20140609.810`.  This scheme was chosen so that users would not
-  have to fiddle with "pinning packages to a specific archive".
-* [Marmalade](http://marmalade-repo.org) features the last actual
-  release, `1.2.1`. This release is identical to `1.2.0`, released in
-  2012, with the exception of a single commit.  So it's pretty old.
-
-Once `2.1.0` is released, `Melpa-Stable` and `Marmalade` will always
-feature the latest (bugfix or feature) release, while `Melpa` will
-once more feature a bleeding edge development snapshot, not
-recommended for casual users.
-
-So then, which version should I use?
-
-* If you are currently still using `1.2.*` then you might as well keep
-  using that until `2.1.0` is releases. This includes a massive speedup
-  when showing diffs.
-* If you are getting Magit from the `Melpa` archive you might want to
-  consider switching to `Melpa-Stable`.  But since many other packages
-  are not yet available from there, you might want to delay that until
-  `2.1.0` is released.  But once that does happen, you should switch,
-  because the version from `Melpa` will then once more be a bleeding
-  edge snapshot.
-* If you think Magit would be so much better if only [some feature]
-  were implemented, you should use the `next` branch.  The chances are
-  there that I agree and have already implemented it - on `next`.  To
-  do so you have to clone the `magit/git-modes` and `magit/magit`
-  repositories, checkout the `next` branches and run `make`.  You might
-  want to see issue [#1220](https://github.com/magit/magit/issues/1220)
-  first.
 
 ### How can I install the next version?
 
