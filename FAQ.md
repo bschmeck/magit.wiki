@@ -3,7 +3,7 @@
 ### Feature Freeze
 
 Magit is now in feature freeze,
-see [CONTRIBUTING](https://github.com/magit/magit/CONTRIBUTING.md)
+see [CONTRIBUTING](https://github.com/magit/magit/blob/master/CONTRIBUTING.md)
 for more information.
 
 ### Roadmap toward 2.1.0
