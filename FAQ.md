@@ -10,26 +10,6 @@ for more information.
 
 See [Roadmap toward 2.1.0](https://github.com/magit/magit/issues/1645).
 
-### Don't complain about how old the last release is
-
-This is not the time to complain about the fact that there has not
-been a major release in over two years.  I do agree that it would have
-been better to create a few minor or even major releases along the way.
-It's obvious in hintsight, but this is the first ever popular software
-that I maintain, so cut me some slack.
-
-While I have said this many times before and so far have been wrong
-about it every single time, I still do think that the next stable
-release is now actually something that is going to happen soon.
-
-This FAQ used to discuss this in more detail but since that did not
-keep certain users from complaining, telling me about best practices,
-and accusing me of making excuses; I have now reduced this to the
-above request.
-
-Also see [Which version should I install?](#which-version-should-i-install)
-below.
-
 ## FAQ
 
 * [Which version should I install?](#which-version-should-i-install)
