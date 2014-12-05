@@ -32,16 +32,15 @@ If you are new to Magit we strongly recommend that you install it from
 branch.  Do *not* install it from [Marmalade](http://marmalade-repo.org)
 as that version is very old.
 
-If you are currently using `1.2.*` (e.g. from Marmalade), then you it
+If you are currently using `1.2.*` (e.g. from Marmalade), then it
 might be a good idea to keep doing so, for the time being.  The
 version from Melpa differs considerable from the `1.2.*` series, and
 if you do update then this will take some time to get used to.  The
 next release (`2.1.0`) is already on the horizon and it also differ
 greatly from the Melpa version.  Therefor if you update to the Melpa
 version now, then you will have to adjust your workflow twice.  If,
-and only if, you don't mind having to so (or at least are not going
-to complain about it) then you should consider using the version from
-Melpa now.
+and only if, you don't mind having to so then you should consider
+using the version from Melpa now.
 
 Finally if, and only if, you are a Git and Emacs expert, and don't
 mind beta testing, then install from the `next` branch.
