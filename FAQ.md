@@ -52,8 +52,8 @@ emacsclient executable.  See [this](https://github.com/magit/magit/wiki/Emacscli
 
 ### How can I install the next version?
 
-See [this](https://github.com/magit/magit/tree/next#installation) and
-[that](https://github.com/magit/magit/issues/1220).
+The installation instructions can be found
+[here](https://github.com/magit/magit/tree/next#installation).
 
 ### How can I show Git's output?
 
