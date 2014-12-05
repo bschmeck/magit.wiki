@@ -13,8 +13,8 @@ See [Roadmap toward 2.1.0](https://github.com/magit/magit/issues/1645).
 ## FAQ
 
 * [Which version should I install?](#which-version-should-i-install)
-* [I am having problems committing!](#i-am-having-problems-committing)
 * [How can I install the next version?](#how-can-i-install-the-next-version)
+* [I am having problems committing!](#i-am-having-problems-committing)
 * [How can I show Git's output?](#how-can-i-show-gits-output)
 * [What can I do about poor performance?](#what-can-i-do-about-poor-performance)
 * [Can Magit be used as ediff-version-control-package?](#can-magit-be-used-as-ediff-version-control-package)
@@ -45,15 +45,15 @@ using the version from Melpa now.
 Finally if, and only if, you are a Git and Emacs expert, and don't
 mind beta testing, then install from the `next` branch.
 
-### I am having problems committing!
-
-That likely means that Magit is having problems finding an appropriate
-emacsclient executable.  See [this](https://github.com/magit/magit/wiki/Emacsclient).
-
 ### How can I install the next version?
 
 The installation instructions can be found
 [here](https://github.com/magit/magit/tree/next#installation).
+
+### I am having problems committing!
+
+That likely means that Magit is having problems finding an appropriate
+emacsclient executable.  See [this](https://github.com/magit/magit/wiki/Emacsclient).
 
 ### How can I show Git's output?
 
