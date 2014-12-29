@@ -9,14 +9,19 @@ This is **not** (yet) a complete list of new features.
 * commit
   * <kbd>c F</kbd> instant fixup
   * <kbd>c S</kbd> instant squash
+  * Committing splits the window to show both the commit message and the relevant diff
+ 
 * rebase
   * <kbd>r w</kbd> instantly reword old commit
   * <kbd>r s</kbd> instantly edit old commit
   * TRAMP support
+  
+* branches
+  * the branch manager shows how many commits each branch differs by
 
 ### Compatibility table
 
-Here is a table showing the new way of doing things.
+This table shows the main changes to the default key bindings.
 
 What                 | Before                | After
 ---------------------|-----------------------|----------------------
