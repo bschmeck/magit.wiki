@@ -1,13 +1,8 @@
-# Tips n' tricks
-
-This page is dedicated to tips n' tricks.
+# Tips and tricks
 
 ## New magit interface (the next branch)
 
-Unlike what I have heard people suggest elsewhere this is **not** a
-fairly complete list of new features.  That list will be much much
-longer once I have written it.  This just a list of some new features
-that someone though to be worth to mention here.
+This is **not** (yet) a complete list of new features.
 
 ### New features
 
