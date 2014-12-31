@@ -42,14 +42,12 @@ See [History Manipulation](https://github.com/magit/magit/wiki/History-Manipulat
 
 ## Useful code snippets
 
-### Jump to status buffer instead while using ido to open a file
+### Jump to status buffer while using ido to open a file
 
 Similar to how it's possible to instead open a directory in dired while
 completing a file name (using `C-d`) you can also instead bring up the
 appropriate Magit status buffer.  This does require some setup, see
 `ido-enter-magit-status`'s doc-string.
-
-https://github.com/magit/magit/issues/1533
 
 ### Jump to any open Magit buffer using ido
 
