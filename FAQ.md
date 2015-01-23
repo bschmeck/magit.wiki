@@ -127,6 +127,10 @@ than good by causing annoying delays, then you should disable them.
 * `magit-highlight-indentation`
 * `magit-diff-refine-hunk`
 
+Additionally when viewing large diffs, setting `magit-use-overlays`
+to nil will color diffs using text properties instead of overlays,
+which scale much better.
+
 On the next branch a backup (a stash) is created whenever you "apply"
 a change through Magit (stage, unstage, apply, revert, discard). In a
 small repository that's cheap enough, but in big repositories it's
