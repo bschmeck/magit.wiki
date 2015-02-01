@@ -127,8 +127,6 @@ brute-force variant actually works pretty well here, so let's do that.
 
 *How to stop worrying and learn to love the detached HEAD.*
 
-[This is in part a response to claims that rebasing in Magit is modal
-and that this is a very bad thing.]
 
 If you don't notice your mistake until a few commits later, then you
 have to use interactive rebase.  The most generic variant is `e e`
@@ -144,6 +142,9 @@ so we use the "edit single commit" variant.
 * Manipulate it as above.
 * When done, continue with `r r`, i.e. replay the commits "between
   here and the tip".
+
+[This is in part a response to claims that rebasing in Magit is modal
+and that this is a very bad thing.]
 
 That's it.  This only differs from manipulating the tip of a branch in
 that this tool allows manipulating another commit *as if* it were the
