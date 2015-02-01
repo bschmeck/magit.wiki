@@ -127,6 +127,9 @@ brute-force variant actually works pretty well here, so let's do that.
 
 *How to stop worrying and learn to love the detached HEAD.*
 
+[This is in part a response to claims that rebasing in Magit is modal
+and that this is a very bad thing.]
+
 If you don't notice your mistake until a few commits later, then you
 have to use interactive rebase.  The most generic variant is `e e`
 which start by showing the recent commits in a buffer.  One can then
