@@ -16,7 +16,7 @@ appropriate.  Magit also supports the creation of patches (which can
 then be applied again using `git am`).
 
 The various "apply variants"
-`magit-{apply,stage,unstage,discard,reverse}{-*}` also have been
+`magit-{apply,stage,unstage,discard,reverse}` also have been
 carefully redesigned from the ground up.  Most importantly the
 distinction between what it means to "discard" ("remove (staged or
 unstaged) change", if staged then remove from index *and* worktree ),
@@ -47,7 +47,9 @@ documentation follows below.
 
 [1] Both `e` and `r` are bound to `magit-rebase-popup`, so that we can
 both `e e` for an interactive rebase as well as `r r` for a
-non-interactive rebase.
+non-interactive rebase. *Edit:* I will likely remove the `e` binding,
+there are already not enough keys without binding two keys to the same
+command.
 
 [2] Here the distinction between "revert" and "reverse" blurs a bit.
 Both terms would make sense, but for consistency with Git (`git revert
