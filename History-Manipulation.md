@@ -47,7 +47,7 @@ documentation follows below.
 
 [1] Both `e` and `r` are bound to `magit-rebase-popup`, so that we can
 both `e e` for an interactive rebase as well as `r r` for a
-non-interactive rebase. *Edit:* I will likely remove the `e` binding,
+non-interactive rebase. **Edit:** I will likely remove the `e` binding,
 there are already not enough keys without binding two keys to the same
 command.
 
