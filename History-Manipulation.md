@@ -16,7 +16,7 @@ appropriate.  Magit also supports the creation of patches (which can
 then be applied again using `git am`).
 
 The various "apply variants"
-`magit-{apply,stage,unstage,discard,reverse}` also have been
+`magit-{apply,stage,unstage,discard,reverse}{-*}` also have been
 carefully redesigned from the ground up.  Most importantly the
 distinction between what it means to "discard" ("remove (staged or
 unstaged) change", if staged then remove from index *and* worktree ),

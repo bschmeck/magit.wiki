@@ -1,5 +1,14 @@
 ## Breaking News
 
+### Version 1.4.0 released
+
+This version is based on the `master` branch from which the Melpa and
+Melpa-Stable have been build for a long time now.  For Marmalade users
+it is a major update from the old `1.2.2` release.
+
+Also see the [release notes](https://raw.githubusercontent.com/magit/magit/master/Documentation/RelNotes/1.4.0.txt)
+and the [update instructions](https://github.com/magit/magit/wiki/Installation).
+
 ### Feature Freeze
 
 Magit is now in feature freeze,
@@ -12,7 +21,6 @@ See [Roadmap toward 2.1.0](https://github.com/magit/magit/issues/1645).
 
 ## FAQ
 
-* [Which version should I install?](#which-version-should-i-install)
 * [How can I install the next version?](#how-can-i-install-the-next-version)
 * [I am having problems committing!](#i-am-having-problems-committing)
 * [How can I show Git's output?](#how-can-i-show-gits-output)
@@ -24,26 +32,6 @@ See [Roadmap toward 2.1.0](https://github.com/magit/magit/issues/1645).
 * [There is no Git repository in /ssh:host:/path/to/repository](#there-is-no-git-repository-in-sshhostpathtorepository)
 * [(Windows) Cannot push via https](#windows-cannot-push-via-https)
 * [(Windows) Cannot push with ssh passphrase](#windows-cannot-push-with-ssh-passphrase)
-
-### Which version should I install?
-
-If you are new to Magit we strongly recommend that you install it from
-[Melpa](http://melpa.milkbox.net), which corresponds to the `master`
-branch.  Do *not* install it from [Marmalade](http://marmalade-repo.org)
-as that version is very old.
-
-If you are currently using `1.2.*` (e.g. from Marmalade), then it
-might be a good idea to keep doing so, for the time being.  The
-version from Melpa differs considerably from the `1.2.*` series, and
-if you do update then this will take some time to get used to.  The
-next release (`2.1.0`) is already on the horizon and it also differs
-greatly from the Melpa version.  Therefore if you update to the Melpa
-version now, then you will have to adjust your workflow twice.  If,
-and only if, you don't mind having to so then you should consider
-using the version from Melpa now.
-
-Finally if, and only if, you are a Git and Emacs expert, and don't
-mind beta testing, then install from the `next` branch.
 
 ### How can I install the next version?
 
