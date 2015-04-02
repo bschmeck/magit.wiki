@@ -33,6 +33,10 @@ as described below.
 Updating to `1.4.0` for Melpa-Stable users
 ==========================================
 
+**Temporary note:** The latest version on Melpa-Stable isn't yet
+`1.4.0`.  Wait until the technical difficulties are resolved before
+proceeding as described below.
+
 For a while we have created snapshot tags such as `90150321`.  We did
 this because otherwise Melpa-Stable would have considered `1.2.2` to
 be the latest stable version, but really that's an obsolete release
