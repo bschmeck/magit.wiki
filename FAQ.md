@@ -32,6 +32,7 @@ See [Roadmap toward 2.1.0](https://github.com/magit/magit/issues/1645).
 * [There is no Git repository in /ssh:host:/path/to/repository](#there-is-no-git-repository-in-sshhostpathtorepository)
 * [(Windows) Cannot push via https](#windows-cannot-push-via-https)
 * [(Windows) Cannot push with ssh passphrase](#windows-cannot-push-with-ssh-passphrase)
+* [Emacs 24.5 hangs when loading magit](#emacs-245-hangs-when-loading-magit)
 
 ### How can I install the next version?
 
@@ -228,3 +229,9 @@ sed -rn 's/^([^=]+)=([^;]+);.*/(setenv "\1" "\2")/p' "$env" > "$env".el
 Now you can run `%HOME%\.ssh\agent.env.cmd` from a regular Windows cmd.exe or `(load-file "~/.ssh/agent.env.el")` from Emacs to access ssh-agent loaded keys. Note: **you must start ssh-agent first** (you may close the git bash window after, ssh-agent continues to run).
 
 [sshp]: https://help.github.com/articles/working-with-ssh-key-passphrases#platform-windows
+
+### Emacs 24.5 hangs when loading magit
+
+This is actually triggered by loading tramp, see [Emacs bug #20015][debbug-20015] for details. You can work around the problem by setting `tramp-ssh-controlmaster-options`. Changing your DNS server (e.g. to Google's `8.8.8.8`) may also fix it.
+
+[debbug-20015]: https://debbugs.gnu.org/cgi/bugreport.cgi?bug=20015
