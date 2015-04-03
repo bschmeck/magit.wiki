@@ -47,9 +47,23 @@ a suitable Emacsclient executable.
 
 ### Still doesn't work for me!
 
-Please make sure you are using the latest Magit version.  Please
-double check.  Then restart Emacs and try again.
+Magit tries very hard to locate a suitable emacsclient executable.
+When it fails, then the reason most likely is that someone found yet
+another way to package Emacs without putting the executable on
+`$PATH`, and we have to add another kludge to find it anyway.
 
-If that doesn't help, then put [this script](https://gist.github.com/tarsius/3ab613a7b1182611b396)
-in an Emacs buffer put the cursor after the last parenthesis and type `C-x C-e`.  Then
-open a new issue with this information.
+You can (but should not) work around this issue by fixing it locally.
+Determine the location of the appropriate executable and adjust
+`magit-emacsclient-excecutable` accordingly.  This has two
+disadvantages: (1) it's only fixed for you, so others will likely run
+into the same issue, and (2) once you update Emacs you have to do it
+all over again.
+
+To find the appropriate executable, put
+[this script](https://gist.github.com/tarsius/3ab613a7b1182611b396)
+in an Emacs buffer put the cursor after the last parenthesis and type
+`C-x C-e`.  Maybe you can figure out what the appropriate executable
+is based on that information - maybe you can't, in which case we will
+help you.  In either case, open a new issue and post the script's
+output, possibly accompanied with your own conclusions.  Also explain
+how you installed Emacs and where you got it from.
