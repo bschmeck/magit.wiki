@@ -67,7 +67,7 @@ Using the development version
 =============================
 
 Currently Melpa does **not** track the development branch `next`.
-So you have to [install it from the `next` branch]().
+So you have to [install it from the `next` branch](#installing-from-the-next-branch).
 
 
 Installing from an Elpa archive
