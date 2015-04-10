@@ -12,18 +12,26 @@ Which version should I install?
 on 1th April 2015.  Its the first major release since `1.2.0`, which
 was released in 2012.
 
+The `master` branch is now used exclusively for changes that might
+lead to a bugfix release `1.4.1`.
+
 `2.1.0` will be released later this spring.  It is fairly stable but
 lacks documentation.  If you want to use it now, then you have to
 install it directly from the Git repository.
 
+The `next` branch is used for work toward `2.1.0` release, it is in
+[feature freeze](https://github.com/magit/magit/wiki/FAQ#feature-freeze).
+If everything goes well, `2.1.0` will be released in May, see the
+[roadmap toward 2.1.0](https://github.com/magit/magit/issues/1645).
+
 If you are currently using `1.2.*` from **Marmalade** or your
-distribution's package manager, then you might (or not) want skip this
-version and just wait for `2.1.0`.
+distribution's package manager, then you might (or not) want skip the
+`1.4.0` release and just wait for `2.1.0`.
 
 If you are currently using a snapshot from **Melpa**, then you are
-already using the version which is now known as `1.4.0` (or a snapshot
-which is some commits behind).  On Melpa however that release is known
-as snapshot `20150401`.  Update as usual.
+effectively already using the version which is now known as `1.4.0`
+(or a snapshot which is some commits behind).  On Melpa however that
+release is known as snapshot `20150401`.  Update as usual.
 
 If you are currently using a snapshot from **Melpa-Stable**, then you
 are using a snapshot like `90150321`.  You should update to `1.4.0`,
@@ -171,7 +179,7 @@ tell `make` where to find them, e.g.:
 $ EFLAGS="-L /path/to/git-modes" make lisp docs
 ```
 
-Then add this to you init file:
+Then add this to your init file:
 
 ```lisp
 (add-to-list 'load-path "/path/to/git-modes")
@@ -208,53 +216,46 @@ $ make lisp test
 Installing from the `next` branch
 =================================
 
-The version of Magit on the `next` branch, no longer requires the
-external dependencies `git-commit-mode` and `git-rebase-mode` from the
-`magit/git-modes` repository.  These libraries have been renamed to
-just `git-commit` and `git-rebase` (without the `-mode` suffix) and
-are now part of the Magit repository.
+The version of Magit on the `next` branch, requires at least Emacs
+`24.2` and Git `1.9.4`.  It no longer depends on the packages
+`git-commit-mode` and `git-rebase-mode` from the `magit/git-modes`
+repository.  These libraries have been renamed to just `git-commit`
+and `git-rebase` (without the `-mode` suffix) and are now part of the
+Magit repository.  If you want to use Ido completion you will also
+have to install `ido-ubiquitous`.
 
-So start by uninstalling `git-commit-mode` and `git-rebase-mode`.
+First **uninstall** all instances of `magit`, `git-commit-mode` and
+`git-rebase-mode` that you have currently installed.  Doing this,
+and doing it carefully (e.g. did you also install Magit using your
+distributions package manager at some point?), is **very important**.
 
-Then clone the repository.  To make sure you get the right branch, do
-it like this:
+Then clone the Magit repository and check out the `next` branch:
 
-```sh
-$ git clone --branch next git://github.com/magit/magit.git
-```
+    $ git clone git://github.com/magit/magit.git ~/.emacs.d/site-lisp/magit
+    $ cd ~/.emacs.d/site-lisp/magit
+    $ git checkout next
 
-Then you should byte compile the libraries and generate the
-documentation, though that is not required:
+Then compile the libraries:
 
-```sh
-$ make lisp docs
-```
+    $ make lisp
 
-Then add this to you init file:
+Finally add this to your init file:
 
-```lisp
-(add-to-list 'load-path "/path/to/magit")
-(eval-after-load 'info
-  '(progn (info-initialize)
-          (add-to-list 'Info-directory-list "/path/to/magit/")))
-(require 'magit)
-```
+    (add-to-list 'load-path "~/emacs.d/site-lisp/magit")
+    (require 'magit)
 
-To view available make targets use:
+To update Magit use:
 
-```sh
-$ make help
-```
+    $ git pull
+    $ make clean lisp
 
-To update use:
+To view all available targets use `make help`.
 
-```sh
-$ git pull
-$ make lisp docs
-```
+While the `next` branch comes with `magit.info`, that currently is
+only a stub.  For the real manual see Magit's
+[homepage](http://magit.vc).
 
-Before creating a pull request always run:
-
-```sh
-$ make lisp test
-```
+Note that when you install Magit like this, then it will identify as
+something like `1.4.0-2079-gbbc854f`, while a more correct name is
+`2.0.50`.  Both of these version strings mean "this is essentially
+what will later be released as `2.1.0`".
