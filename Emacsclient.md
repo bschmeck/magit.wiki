@@ -54,7 +54,7 @@ another way to package Emacs without putting the executable on
 
 You can (but should not) work around this issue by fixing it locally.
 Determine the location of the appropriate executable and adjust
-`magit-emacsclient-excecutable` accordingly.  This has two
+`magit-emacsclient-executable` accordingly.  This has two
 disadvantages: (1) it's only fixed for you, so others will likely run
 into the same issue, and (2) once you update Emacs you have to do it
 all over again.
