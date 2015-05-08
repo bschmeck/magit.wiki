@@ -30,6 +30,7 @@ See [Roadmap toward 2.1.0](https://github.com/magit/magit/issues/1645).
 * [Expanding a file to show the diff causes it to disappear!](#expanding-a-file-to-show-the-diff-causes-it-to-disappear)
 * [magit-insert-diff-title: Wrong type argument: char-or-string-p, nil](#magit-insert-diff-title-wrong-type-argument-char-or-string-p-nil)
 * [There is no Git repository in /ssh:host:/path/to/repository](#there-is-no-git-repository-in-sshhostpathtorepository)
+* [My distribution doesn't have Emacs 24.4](#my-distribution-doesnt-have-emacs-244)
 * [(Windows) Cannot push via https](#windows-cannot-push-via-https)
 * [(Windows) Cannot push with ssh passphrase](#windows-cannot-push-with-ssh-passphrase)
 * [Emacs 24.5 hangs when loading magit](#emacs-245-hangs-when-loading-magit)
@@ -192,6 +193,31 @@ remote.
 There are others reasons why Magit/Git might think that there is
 no repository where there actually is one, but when this is being
 reported then it's usually the above.
+
+### My distribution doesn't have Emacs 24.4
+
+If you own the machine, then consider updating to the latest release
+of your distribution.  If you cannot do that, then you will have to
+use a backport package or build Emacs from source.
+
+Installing Emacs from source is quite simple. See the instructions at
+http://git.savannah.gnu.org/cgit/emacs.git/tree/INSTALL and
+http://git.savannah.gnu.org/cgit/emacs.git/tree/INSTALL.REPO to get an
+idea of that this involves.  But when you perform the installation
+then use the instructions for the release you are actually installing.
+
+Unfortunately these instructions do not cover the hardest part (which
+are the hardest part exactly because they are not covered there):
+installing the builttime dependencies.
+
+For that you'll need to perform a web search and find an appropriate
+tutorial for your distribution.  If you thing you should not have had
+to do that yourself, then consider posting an appropriately described
+link to the resource that helped you figure what to do for your
+specific setup.  That way those coming after you have it easier.
+
+* [Building Emacs 24.{4,5} from source on Example Linux](http://example.com)
+* [Installing backported Emacs 24.{4,5} on Example Linux](http://example.com)
 
 ### (Windows) Cannot push via https
 
