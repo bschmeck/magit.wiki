@@ -30,7 +30,6 @@ See [Roadmap toward 2.1.0](https://github.com/magit/magit/issues/1645).
 * [Expanding a file to show the diff causes it to disappear!](#expanding-a-file-to-show-the-diff-causes-it-to-disappear)
 * [magit-insert-diff-title: Wrong type argument: char-or-string-p, nil](#magit-insert-diff-title-wrong-type-argument-char-or-string-p-nil)
 * [There is no Git repository in /ssh:host:/path/to/repository](#there-is-no-git-repository-in-sshhostpathtorepository)
-* [(Windows) There is no Git repository in /path/to/local/repo](#windows-there-is-no-git-repository-in-pathtolocalrepo)
 * [(Windows) Cannot push via https](#windows-cannot-push-via-https)
 * [(Windows) Cannot push with ssh passphrase](#windows-cannot-push-with-ssh-passphrase)
 * [Emacs 24.5 hangs when loading magit](#emacs-245-hangs-when-loading-magit)
@@ -193,22 +192,6 @@ remote.
 There are others reasons why Magit/Git might think that there is
 no repository where there actually is one, but when this is being
 reported then it's usually the above.
-
-### (Windows) There is no Git repository in /path/to/local/repo
-
-Apparently Cgywin does something very stupid with mount points which
-MSysGit does not.  The solution appears to be to tell Cygwin not to be
-stupid, as on [this](http://unix.stackexchange.com/questions/44677)
-stackoverflow question, which comes with a very accurate cartoon and
-the solution of adding this line to `/etc/fstab`:
-
-```
-none / cygdrive binary 0 0
-```
-
-Note that I don't use Windows and cannot confirm this actually works.
-If you try this, then please comment on #1318 to let me know how it
-went.
 
 ### (Windows) Cannot push via https
 
