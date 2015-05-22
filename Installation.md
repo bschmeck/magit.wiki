@@ -217,7 +217,7 @@ Installing from the `next` branch
 =================================
 
 The version of Magit on the `next` branch, requires at least Emacs
-`24.2` and Git `1.9.4`.  It no longer depends on the packages
+`24.4` and Git `1.9.4`.  It no longer depends on the packages
 `git-commit-mode` and `git-rebase-mode` from the `magit/git-modes`
 repository.  These libraries have been renamed to just `git-commit`
 and `git-rebase` (without the `-mode` suffix) and are now part of the
