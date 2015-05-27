@@ -13,6 +13,10 @@ git, so operations requiring a password will hang indefinitely. It's
 possible to work around this by configuring git so that Magit doesn't
 need to send it a password, there are several methods to do this.
 
+The following assumes native Emacs and [Git for Windows][wgit].
+
+[wgit]: https://msysgit.github.io/
+
 # git-gui--askpass
 
 If you access the remote over https, the `GIT_ASKPASS` environment
