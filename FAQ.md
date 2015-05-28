@@ -221,40 +221,11 @@ specific setup.  That way those coming after you have it easier.
 
 ### (Windows) Cannot push via https
 
-For at least some people pushing to a remote repository using https
-fails because Git never writes the password prompt to stdout and Magit
-therefore cannot forward it to the user.  This problem is not unique
-to Magit and it is unknown how to fix it.
-
-One workaround is to just never push using https. If you only ever
-push to Github you should adjust your configuration to use ssh
-instead, following [these instructions][sshp].
-If you are forced to use https sometimes, then you can tell Git to use
-a graphical popup to read the password. Unfortunately that means that
-all passwords are read like this, so you might want to only evaluate
-the following before pushing with https. If you have to do so often
-add this to your init file instead.
-
-```lisp
-(setenv "GIT_ASKPASS" "git-gui--askpass")
-```
-
-You might also want to try [Password caching](https://help.github.com/articles/set-up-git#password-caching)
-and [Using SSH over the HTTPS port](https://help.github.com/articles/using-ssh-over-the-https-port).
-Please let as know if one of these options works for you, so that we
-can update this point.
+See [Pushing with Magit from Windows](https://github.com/magit/magit/wiki/Pushing-with-Magit-from-Windows).
 
 ### (Windows) Cannot push with ssh passphrase
 
-Github's "[Working with SSH key passphrases][sshp]" doesn't cover using `ssh-agent` from native Windows processes (eg Emacs). Add the following lines to Github's `agent_start` function:
-```sh
-sed -rn 's/^([^=]+)=([^;]+);.*/set \1=\2/p' "$env" > "$env".cmd
-sed -rn 's/^([^=]+)=([^;]+);.*/(setenv "\1" "\2")/p' "$env" > "$env".el
-```
-
-Now you can run `%HOME%\.ssh\agent.env.cmd` from a regular Windows cmd.exe or `(load-file "~/.ssh/agent.env.el")` from Emacs to access ssh-agent loaded keys. Note: **you must start ssh-agent first** (you may close the git bash window after, ssh-agent continues to run).
-
-[sshp]: https://help.github.com/articles/working-with-ssh-key-passphrases#platform-windows
+See [Pushing with Magit from Windows](https://github.com/magit/magit/wiki/Pushing-with-Magit-from-Windows).
 
 ### Emacs 24.5 hangs when loading magit
 
