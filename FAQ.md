@@ -34,6 +34,7 @@ See [Roadmap toward 2.1.0](https://github.com/magit/magit/issues/1645).
 * [(Windows) Cannot push via https](#windows-cannot-push-via-https)
 * [(Windows) Cannot push with ssh passphrase](#windows-cannot-push-with-ssh-passphrase)
 * [Emacs 24.5 hangs when loading magit](#emacs-245-hangs-when-loading-magit)
+* [How to show diffs for gpg-encrypted files?](#how-to-show-diffs-for-gpg-encrypted-files)
 
 ### How can I install the next version?
 
@@ -232,3 +233,12 @@ See [Pushing with Magit from Windows](https://github.com/magit/magit/wiki/Pushin
 This is actually triggered by loading tramp, see [Emacs bug #20015][debbug-20015] for details. You can work around the problem by setting `tramp-ssh-controlmaster-options`. Changing your DNS server (e.g. to Google's `8.8.8.8`) may also fix it.
 
 [debbug-20015]: https://debbugs.gnu.org/cgi/bugreport.cgi?bug=20015
+
+### How to show diffs for gpg-encrypted files?
+
+Git can do it, and magit can use git capabilty for this:
+
+    git config --global diff.gpg.textconv "gpg --no-tty --decrypt"
+    echo "*.gpg filter=gpg diff=gpg" > .gitattributes
+
+Then git will use gpg when diffing .gpg files.
