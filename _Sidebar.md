@@ -21,5 +21,5 @@
 ***
 ## Tutorials
 
-* [Pushing with Magit from Windows](https://github.com/magit/magit/wiki/Pushing-with-Magit-from-Windows)
+* [Pushing from Windows](https://github.com/magit/magit/wiki/Pushing-with-Magit-from-Windows)
 * [History Manipulation](https://github.com/magit/magit/wiki/History-Manipulation)
