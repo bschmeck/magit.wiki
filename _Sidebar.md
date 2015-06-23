@@ -1,11 +1,10 @@
-[Homepage](http://magit.vc) |
-[Wiki](https://github.com/magit/magit/wiki) |
-[Repo](https://github.com/magit/magit)
+[wiki](https://github.com/magit/magit/wiki) |
+[home](http://magit.vc) |
+[repo](https://github.com/magit/magit)
 
 ***
-## Manual
+## Manuals
 ### 2.1
-*Will be released 1th July.*
 * [Magit](http://magit.vc/manual/magit)
 * [Magit-Popup](http://magit.vc/manual/magit-popup)
 * [With-Editor](http://magit.vc/manual/with-editor)
