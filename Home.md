@@ -110,7 +110,6 @@ Thanks to all of you, may (the history of) the source be with you!
 
 [emacs]: http://www.gnu.org/software/emacs
 [git]:   http://git-scm.com
-[vc]:    http://www.gnu.org/software/emacs/manual/html_node/emacs/Version-Control.html
 
 [jonas]:   http://emacsair.me
 [marius]:  https://github.com/mvollmer
