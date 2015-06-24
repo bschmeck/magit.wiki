@@ -1,78 +1,18 @@
-* [Which version should I install?](#which-version-should-i-install)
-* [Updating to `1.4.0` for Melpa-Stable users](#updating-to-1.4.0-for-melpa-stable-users)
-* [Using the development version](#using-the-development-version)
+2.1.0 will be released on the 1th of July
+=========================================
+
+Below you find instructions on how to install **`1.4.2`**, before the
+release of `2.1.0`.
+
+If you want to install the `2.0.50` pre-release now, then instead
+follow [these](http://magit.vc/manual/magit/Installation.html)
+instructions.
+
+***
+
 * [Installing from an Elpa archive](#installing-from-an-elpa-archive)
+* [Updating to `1.4.2` for Melpa-Stable users](#updating-to-1.4.2-for-melpa-stable-users)
 * [Installing from the `master` branch](#installing-from-the-master-branch)
-* [Installing from the `next` branch](#installing-from-the-next-branch)
-
-Which version should I install?
-===============================
-
-`1.4.0` was [released](https://raw.githubusercontent.com/magit/magit/next/Documentation/RelNotes/1.4.0.txt)
-on 1th April 2015.  Its the first major release since `1.2.0`, which
-was released in 2012.
-
-The `master` branch is now used exclusively for changes that might
-lead to a bugfix release `1.4.1`.
-
-`2.1.0` will be released later this spring.  It is fairly stable but
-lacks documentation.  If you want to use it now, then you have to
-install it directly from the Git repository.
-
-The `next` branch is used for work toward `2.1.0` release, it is in
-[feature freeze](https://github.com/magit/magit/wiki/FAQ#feature-freeze).
-If everything goes well, `2.1.0` will be released in May, see the
-[roadmap toward 2.1.0](https://github.com/magit/magit/issues/1645).
-
-If you are currently using `1.2.*` from **Marmalade** or your
-distribution's package manager, then you might (or not) want skip the
-`1.4.0` release and just wait for `2.1.0`.
-
-If you are currently using a snapshot from **Melpa**, then you are
-effectively already using the version which is now known as `1.4.0`
-(or a snapshot which is some commits behind).  On Melpa however that
-release is known as snapshot `20150401`.  Update as usual.
-
-If you are currently using a snapshot from **Melpa-Stable**, then you
-are using a snapshot like `90150321`.  You should update to `1.4.0`,
-as described below.
-
-
-Updating to `1.4.0` for Melpa-Stable users
-==========================================
-
-For a while we have created snapshot tags such as `90150321`.  We did
-this because otherwise Melpa-Stable would have considered `1.2.2` to
-be the latest stable version, but really that's an obsolete release
-and there just wasn't a current release.
-
-Now that there is a somewhat current release you have to "downgrade"
-to `1.4.0`.  To do so, first uninstall `magit-9015****`, quit Emacs,
-start a new Emacs instance, and only then re-install Magit.  To be on
-the safe side also uninstall `git-commit-mode` and `git-rebase-mode`
-at the same time as `magit`.
-
-If you are using Melpa *and* Melpa-Stable and would like to install
-Magit from Melpa-Stable, then you have to pin it to that archive, by
-adding this to your init file:
-
-```lisp
-(add-to-list 'package-pinned-packages '(magit . "melpa-stable"))
-```
-
-1. uninstall `magit`, `git-commit-mode`, and `git-rebase-mode`
-2. maybe pin `magit` to Melpa-Stable
-3. quit Emacs
-4. start Emacs
-5. install `magit`
-
-
-Using the development version
-=============================
-
-Currently Melpa does **not** track the development branch `next`.
-So you have to [install it from the `next` branch](#installing-from-the-next-branch).
-
 
 Installing from an Elpa archive
 ===============================
@@ -135,6 +75,33 @@ If you are using Melpa-Stable or Marmalade this should install
 something like `magit-1.4.0`, if you are using Melpa then a snapshot
 such as `magit-20150401` is installed.
 
+Updating to `1.4.2` for Melpa-Stable users
+==========================================
+
+For a while we have created snapshot tags such as `90150321`.  We did
+this because otherwise Melpa-Stable would have considered `1.2.2` to
+be the latest stable version, but really that's an obsolete release
+and there just wasn't a current release.
+
+Now that there is a somewhat current release you have to "downgrade"
+to `1.4.2`.  To do so, first uninstall `magit-9015****`, quit Emacs,
+start a new Emacs instance, and only then re-install Magit.  To be on
+the safe side also uninstall `git-commit-mode` and `git-rebase-mode`
+at the same time as `magit`.
+
+If you are using Melpa *and* Melpa-Stable and would like to install
+Magit from Melpa-Stable, then you have to pin it to that archive, by
+adding this to your init file:
+
+```lisp
+(add-to-list 'package-pinned-packages '(magit . "melpa-stable"))
+```
+
+1. uninstall `magit`, `git-commit-mode`, and `git-rebase-mode`
+2. maybe pin `magit` to Melpa-Stable
+3. quit Emacs
+4. start Emacs
+5. install `magit`
 
 Installing from the `master` branch
 ===================================
@@ -172,8 +139,9 @@ documentation, though that is not required:
 $ make lisp docs
 ```
 
-Unless all dependencies are installed at `../DEPENDENCY` you have to
-tell `make` where to find them, e.g.:
+Unless `git-commit-mode` and `git-rebase-mode`were installed using
+`package.el` or manually at `/path/to/magit/../git-modes`, then you
+have to tell `make` where to find them, e.g.:
 
 ```sh
 $ EFLAGS="-L /path/to/git-modes" make lisp docs
@@ -211,55 +179,3 @@ Before creating a pull request always run:
 ```sh
 $ make lisp test
 ```
-
-
-Installing from the `next` branch
-=================================
-
-The version of Magit on the `next` branch, requires at least Emacs
-`24.4` and Git `1.9.4`.  It no longer depends on the packages
-`git-commit-mode` and `git-rebase-mode` from the `magit/git-modes`
-repository.  These libraries have been renamed to just `git-commit`
-and `git-rebase` (without the `-mode` suffix) and are now part of the
-Magit repository.  If you want to use Ido completion you will also
-have to install `ido-ubiquitous`.
-
-First **uninstall** all instances of `magit`, `git-commit-mode` and
-`git-rebase-mode` that you have currently installed.  Doing this,
-and doing it carefully (e.g. did you also install Magit using your
-distributions package manager at some point?), is **very important**.
-
-Then clone the Magit repository and check out the `next` branch:
-
-    $ git clone git://github.com/magit/magit.git ~/.emacs.d/site-lisp/magit
-    $ cd ~/.emacs.d/site-lisp/magit
-    $ git checkout next
-
-Then compile the libraries:
-
-    $ make lisp
-
-Or if you did not install dash using package.el, use this:
-
-    $ DASH_DIR=/path/to/dash make lisp
-
-Finally add this to your init file:
-
-    (add-to-list 'load-path "~/.emacs.d/site-lisp/magit")
-    (require 'magit)
-
-To update Magit use:
-
-    $ git pull
-    $ make clean lisp
-
-To view all available targets use `make help`.
-
-While the `next` branch comes with `magit.info`, that currently is
-only a stub.  For the real manual see Magit's
-[homepage](http://magit.vc).
-
-Note that when you install Magit like this, then it will identify as
-something like `1.4.0-2079-gbbc854f`, while a more correct name is
-`2.0.50`.  Both of these version strings mean "this is essentially
-what will later be released as `2.1.0`".
