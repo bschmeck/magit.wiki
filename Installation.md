@@ -239,6 +239,10 @@ Then compile the libraries:
 
     $ make lisp
 
+Or if you did not install dash using package.el, use this:
+
+    $ DASH_DIR=/path/to/dash make lisp
+
 Finally add this to your init file:
 
     (add-to-list 'load-path "~/.emacs.d/site-lisp/magit")
