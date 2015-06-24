@@ -24,6 +24,7 @@
   to perform almost all of their daily version control tasks directly
   from within Emacs.  While many fine Git clients exist, only Magit
   and Git itself deserve to be called porcelains.
+  <a href="http://magit.vc/about.html">(more)</a>
 </p>
 ***
 
