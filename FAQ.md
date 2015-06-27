@@ -1,25 +1,26 @@
-## Breaking News
+2.1.0 will be released on the 1th of July
+=========================================
 
-### Version 1.4.0 released
+[Below](#faq-for-142) you find the FAQ for the `1.4.2` release.
 
-This version is based on the `master` branch from which the Melpa and
-Melpa-Stable have been build for a long time now.  For Marmalade users
-it is a major update from the old `1.2.2` release.
+Starting with `2.1.0` the FAQ is
+[part of the manual](http://magit.vc/manual/magit/FAQ.html), but
+sometimes a frequently question might not have made it into the manual
+yet or is only of temporary concern, in which case it will be answered
+here.
 
-Also see the [release notes](https://raw.githubusercontent.com/magit/magit/master/Documentation/RelNotes/1.4.0.txt)
-and the [update instructions](https://github.com/magit/magit/wiki/Installation).
+Frequently **and recently** asked questions
+-------------------------------------------
 
-### Feature Freeze
+These questions have not made it into the `2.1.0` manual yet, or they
+are only of temporary interest and will never make it into the manual.
 
-Magit is now in feature freeze,
-see [CONTRIBUTING](https://github.com/magit/magit/blob/master/CONTRIBUTING.md)
-for more information.
+### Some key no longer does what it used to do
 
-### Roadmap toward 2.1.0
+Answer coming soon.
 
-See [Roadmap toward 2.1.0](https://github.com/magit/magit/issues/1645).
-
-## FAQ
+FAQ for 1.4.2
+-------------
 
 * [How can I install the next version?](#how-can-i-install-the-next-version)
 * [I am having problems committing!](#i-am-having-problems-committing)
