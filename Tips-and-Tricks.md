@@ -46,8 +46,3 @@ Similar to how it's possible to instead open a directory in dired while
 completing a file name (using `C-d`) you can also instead bring up the
 appropriate Magit status buffer.  This does require some setup, see
 `ido-enter-magit-status`'s doc-string.
-
-### Jump to any open Magit buffer using ido
-
-(TODO improve this a bit and directly include the code here)
-https://github.com/magit/magit/issues/1532
