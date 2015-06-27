@@ -17,7 +17,7 @@ are only of temporary interest and will never make it into the manual.
 
 ### Some key no longer does what it used to do
 
-Answer coming soon.
+See the [[list of changed key bindings|Changed-Key-Bindings]].
 
 FAQ for 1.4.2
 -------------

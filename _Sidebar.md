@@ -15,10 +15,14 @@
 ***
 ## FAQ
 
-* [FAQ](https://github.com/magit/magit/wiki/FAQ)
+* permanent [FAQ](http://magit.vc/manual/magit/FAQ.html)
+* recent [[FAQ|FAQ]]
+* old [[FAQ for 1.4.2|FAQ#faq-for-142]]
 
 ***
 ## Tutorials
 
-* [Pushing from Windows](https://github.com/magit/magit/wiki/Pushing-with-Magit-from-Windows)
-* [History Manipulation](https://github.com/magit/magit/wiki/History-Manipulation)
+* [[Cheatsheet|Cheatsheet]]
+* [[Changed Key Bindings|Changed Key Bindings]]
+* [[Pushing from Windows|Pushing with Magit from Windows]]
+* [[History Manipulation|History Manipulation]]
