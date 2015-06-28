@@ -71,34 +71,22 @@ entering any password/passphrase.
 # OpenSSH passphrase caching, via ssh-agent
 
 If an OpenSSH key is protected by a passphrase, it can be used with
-Magit by caching the passphrase with ssh-agent. Github's
-["Working with SSH key passphrases"][ssh-agent] explains how to setup
-ssh-agent, but a few tweaks are required to allow native Windows
-process (e.g. Emacs) to access the running ssh-agent.
-
-Add the following lines to Github's `agent_start` function:
-
-    sed -rn 's/^([^=]+)=([^;]+);.*/set \1=\2/p' "$env" > "$env".cmd
-    sed -rn 's/^([^=]+)=([^;]+);.*/(setenv "\1" "\2")/p' "$env" > "$env".el
-
-Now you can run `%HOME%\.ssh\agent.env.cmd` from a regular Windows
-cmd.exe or `(load-file "~/.ssh/agent.env.el")` from Emacs to access
-ssh-agent loaded keys. Note: you must start ssh-agent first (you may
-close the git bash window after, ssh-agent continues to run).
+Magit by caching the passphrase with ssh-agent. Install the
+[ssh-agency] package to manage this for you.
 
 Pros:
-- No additional installation needed: OpenSSH comes installed with Git
-for Windows.
+- No additional installation (apart from a small Emacs package)
+needed: OpenSSH comes installed with Git for Windows.
 - Don't need to type anything after entering the passphrase on
 startup.
 - Secure: your SSH keys cannot be used without entering the
 passphrase.
 
 Cons:
-- A bit tricky to setup: you have to ensure everything is started in
-the right order.
+- One more package to install.
 
 [ssh-agent]: https://help.github.com/articles/working-with-ssh-key-passphrases/#platform-windows
+[ssh-agency]: https://github.com/magit/ssh-agency
 
 Note: in theory it should be possible to use `SSH_ASKPASS` to get a
 GUI prompt similar to `GIT_ASKPASS`, but it requires passing the
@@ -110,14 +98,39 @@ which Emacs does not do.
 
 Check that your remote is using an SSH url.
 
-Make sure you have started ssh-agent by running a git bash shell
-first. Only *after* that should you execute `(load-file
-"~/.ssh/agent.env.el")` in Emacs.
+check the result of evaluating:
 
-Confirm you have the right keys by doing `git push` from the git bash
-shell. You should only have to enter your passphrase once. Try it from
-cmd.exe after executing `%HOME%\.ssh\agent.env.cmd`, you shouldn't
-have to enter any passphrase at all.
+```elisp
+(list ssh-agency-add-executable (file-executable-p ssh-agency-add-executable)
+      ssh-agency-agent-executable (file-executable-p ssh-agency-agent-executable))
+```
+
+You should get something like
+`("c:/Program Files (x86)/Git/bin/ssh-add.exe" t "c:/Program Files (x86)/Git/bin/ssh-agent.exe" t)`
+
+If you get `nil` instead of `t`, customize `ssh-agency-add-executable`
+and `ssh-agency-agent-executable` to the correct paths (this should
+only be necessary if you installed ssh in a non-standard place).
+
+If it still doesn't work, try running:
+```elisp
+(call-process-shell-command
+  (concat "start \"ssh-add\" cmd /K" (shell-quote-argument ssh-agency-add-executable)))
+```
+
+This will open a console. If you didn't get prompted to input your
+passphrase, try running the following commands at the console
+(adjusting the `ssh-add.exe` paths if needed):
+
+```
+"c:/Program Files (x86)/Git/bin/ssh-add.exe" -l
+"c:/Program Files (x86)/Git/bin/ssh-add.exe" path/to/your/ssh/key/
+```
+
+Customize
+([TODO: add custom key option](https://github.com/magit/ssh-agency/issues/1))
+so `ssh-agency` will find your keys automatically from now on.
+
 
 # Using SSH keys with PuTTY
 
