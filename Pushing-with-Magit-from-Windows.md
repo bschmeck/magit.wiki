@@ -68,6 +68,15 @@ Check that your remote is using an SSH url.
 Check that you can run `git push` from the command line without
 entering any password/passphrase.
 
+If you haven't set `HOME` environment variable, do so (otherwise, git
+and ssh will use a different `HOME` depending on whether they are
+started from the command line or from Emacs). The easiest way is `setx
+HOME C:/path/to/home`. See
+[What are PATH and other environment variables, and how can I set or use them?][win-env]
+for more information.
+
+[win-env]: http://superuser.com/questions/284342/what-are-path-and-other-environment-variables-and-how-can-i-set-or-use-them/284351#284351
+
 # OpenSSH passphrase caching, via ssh-agent
 
 If an OpenSSH key is protected by a passphrase, it can be used with
@@ -96,9 +105,9 @@ which Emacs does not do.
 
 **Troubleshooting**
 
-Check that your remote is using an SSH url.
+Check that using a passphrase-less key works first.
 
-check the result of evaluating:
+Check the result of evaluating:
 
 ```elisp
 (list ssh-agency-add-executable (file-executable-p ssh-agency-add-executable)
