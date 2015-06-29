@@ -127,9 +127,8 @@ passphrase, try running the following commands at the console
 "c:/Program Files (x86)/Git/bin/ssh-add.exe" path/to/your/ssh/key/
 ```
 
-Customize
-([TODO: add custom key option](https://github.com/magit/ssh-agency/issues/1))
-so `ssh-agency` will find your keys automatically from now on.
+Customize `ssh-agency-keys` so `ssh-agency` will find your keys
+automatically from now on.
 
 
 # Using SSH keys with PuTTY
