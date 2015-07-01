@@ -15,4 +15,4 @@ You might also be interested in the following pages here on the wiki.
 They cover topics which many users need a little help with at first.
 
 * [History-Manipulation](https://github.com/magit/magit/wiki/History-Manipulation)
-* [Pushing with Magit from Windows](https://github.com/magit/magit/wiki/Pushing-with-Magit-from-Windows
+* [Pushing with Magit from Windows](https://github.com/magit/magit/wiki/Pushing-with-Magit-from-Windows)
