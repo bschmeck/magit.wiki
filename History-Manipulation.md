@@ -1,8 +1,3 @@
-Support for "history manipulation" has been completed on the `next`
-branch.  Instructions on how to install the `next` branch can be found
-[here](https://github.com/magit/magit/tree/next#installation).
-
-
 Magit now fully supports the sequence operations `git
 (rebase|cherry-pick|revert|am) ...`, and implements several variants
 of `git commit` which can not only be used to manipulate the commit at
