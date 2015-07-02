@@ -1,12 +1,16 @@
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc/generate-toc again -->
 **Table of Contents**
 
+- [Introduction](#introduction)
+    - [Before starting: set `HOME`](#before-starting-set-home)
 - [git-gui--askpass](#git-gui--askpass)
 - [Passphrase-less OpenSSH key](#passphrase-less-openssh-key)
 - [OpenSSH passphrase caching, via ssh-agent](#openssh-passphrase-caching-via-ssh-agent)
 - [Using SSH keys with PuTTY](#using-ssh-keys-with-putty)
 
 <!-- markdown-toc end -->
+
+# Introduction
 
 Under Windows, Magit is unable to intercept the password prompt from
 git, so operations requiring a password will hang indefinitely. It's
@@ -16,6 +20,27 @@ need to send it a password, there are several methods to do this.
 The following assumes native Emacs and [Git for Windows][wgit].
 
 [wgit]: https://msysgit.github.io/
+
+## Before starting: set `HOME`
+
+If you haven't explicitly set the `HOME` environment variable, do so
+now. Not doing this means git (and ssh) will use a different `HOME`
+depending on whether or not they were called from Emacs. For https
+remotes this will only have the effect of ignoring any `.gitconfig`
+you may have set. But if OpenSSH can't find it's config files
+(especially `known_hosts`), you won't be able to use it from magit at
+all.
+
+The easiest way is to run `setx HOME C:/path/to/home` from a `cmd.exe`
+console. See
+[What are PATH and other environment variables, and how can I set or use them?][win-env]
+for more information.
+
+Note that you should move your config files from whichever `HOME` you
+didn't choose to the new common one.
+
+[win-env]: http://superuser.com/questions/284342/what-are-path-and-other-environment-variables-and-how-can-i-set-or-use-them/284351#284351
+
 
 # git-gui--askpass
 
@@ -65,17 +90,11 @@ Cons:
 
 Check that your remote is using an SSH url.
 
+Make sure you have explictly set `HOME`
+([see above](#before-starting-set-home)).
+
 Check that you can run `git push` from the command line without
 entering any password/passphrase.
-
-If you haven't set `HOME` environment variable, do so (otherwise, git
-and ssh will use a different `HOME` depending on whether they are
-started from the command line or from Emacs). The easiest way is `setx
-HOME C:/path/to/home`. See
-[What are PATH and other environment variables, and how can I set or use them?][win-env]
-for more information.
-
-[win-env]: http://superuser.com/questions/284342/what-are-path-and-other-environment-variables-and-how-can-i-set-or-use-them/284351#284351
 
 # OpenSSH passphrase caching, via ssh-agent
 
