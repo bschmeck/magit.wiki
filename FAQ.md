@@ -9,7 +9,30 @@ questions below.  These questions are either only relevant for a short
 period of time and therefore won't be added to the manual or they just
 haven't been added to the manual yet.
 
-* none
+### Point is wrong in COMMIT_EDITMSG buffers!
+
+Magit and `git-commit` don't fiddle with point in the buffer used to
+write commit messages, so something else must be doing it.
+
+You have probably globally enabled a mode which does restore point in
+file-visiting buffers.  It might be a bit surprising, but when you
+write a commit message, then you are actually editing a file.
+
+So you have to figure out which package is doing.  `saveplace`,
+`pointback`, and `session` are likely candidates.  These snippets
+might help.
+
+```elisp
+(setq session-name-disable-regexp "\\(?:\\`'\\.git/[A-Z_]+\\'\\)")
+
+(with-eval-after-load 'pointback
+  (lambda ()
+    (when (or git-commit-mode
+              git-rebase-mode)
+      (pointback-mode -1))))
+```
+
+----
 
 You might also be interested in the following pages here on the wiki.
 They cover topics which many users need a little help with at first.
