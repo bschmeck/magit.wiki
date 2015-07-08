@@ -31,6 +31,9 @@ might help.
               git-rebase-mode)
       (pointback-mode -1))))
 ```
+### Where is the branch manager ?
+
+Magit (prior to version 2.1.0) had a "branch manager" . This functionality is now found in `magit-show-refs-popup` bound to `y`. See also issue [#2017](https://github.com/magit/magit/issues/2017).
 
 ----
 
