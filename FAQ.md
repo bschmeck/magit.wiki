@@ -35,7 +35,7 @@ might help.
 
 Magit (prior to version 2.1.0) had a "branch manager" . This functionality is now found in `magit-show-refs-popup` bound to `y`. See also issue [#2017](https://github.com/magit/magit/issues/2017).
 
-### I changed several thousand files and now Magit is unusable
+### I changed several thousand files at once and now Magit is unusable
 
 Magit is not expected to work under such conditions. It sure would be
 nice if it did, and maybe some day it will. But for now I recommend
