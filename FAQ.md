@@ -22,12 +22,6 @@ So you have to figure out which package is doing.  `saveplace`,
 `pointback`, and `session` are likely candidates.  These snippets
 might help.
 
-### I changed several thousand files and now Magit is unusable
-
-Magit is not expected to work under such conditions. It sure would be
-nice if it did, and maybe some day it will. But for now I recommend
-you use the command line to complete this one commit.
-
 ```elisp
 (setq session-name-disable-regexp "\\(?:\\`'\\.git/[A-Z_]+\\'\\)")
 
@@ -40,6 +34,12 @@ you use the command line to complete this one commit.
 ### Where is the branch manager ?
 
 Magit (prior to version 2.1.0) had a "branch manager" . This functionality is now found in `magit-show-refs-popup` bound to `y`. See also issue [#2017](https://github.com/magit/magit/issues/2017).
+
+### I changed several thousand files and now Magit is unusable
+
+Magit is not expected to work under such conditions. It sure would be
+nice if it did, and maybe some day it will. But for now I recommend
+you use the command line to complete this one commit.
 
 ----
 
