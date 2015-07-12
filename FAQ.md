@@ -33,7 +33,7 @@ might help.
 ```
 ### Where is the branch manager ?
 
-Magit (prior to version 2.1.0) had a "branch manager" . This functionality is now found in `magit-show-refs-popup` bound to `y`. See also issue [#2017](https://github.com/magit/magit/issues/2017).
+Magit (prior to version 2.1.0) had a "branch manager" . This functionality is now found in `magit-show-refs-popup` bound to `y`. See also issue [#2017](https://github.com/magit/magit/issues/2017). The old binding `b v` has been temporarily restored for the sake of FAQ-resistant users. But that binding now also instructs the user to use `y` instead, and it will also go away again eventually.
 
 ### I changed several thousand files at once and now Magit is unusable
 
