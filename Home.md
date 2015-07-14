@@ -37,9 +37,17 @@
 ***
 
 <p align="center">
-  Magit <b>2.1</b> and later (aka &gt; <b>20150701</b>)
-  requires at least Emacs <b>24.4</b> and Git <b>1.9.4</b>.
+  <img src="http://magit.vc/img/r.png" align="top">
+  User who haven't read the
+  <a href="http://magit.vc/manual/magit/FAQ.html"><b>FAQ</b></a>
+  are frequently surprised that:
+  <img src="http://magit.vc/img/l.png" align="top">
 </p>
+
+- Magit 2.1 and later (aka > 20150701) requires at least
+  Emacs 24.4 and Git 1.9.4.
+- The branch manager has moved to <kbd>y</kbd>.
+
 ***
 
 Support
