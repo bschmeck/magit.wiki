@@ -4,20 +4,15 @@
 
 ***
 ## Manuals
-### 2.1
 * [Magit](http://magit.vc/manual/magit)
 * [Magit-Popup](http://magit.vc/manual/magit-popup)
 * [With-Editor](http://magit.vc/manual/with-editor)
 
-### 1.4
-* [Magit](http://magit.vc/manual/1.4/magit)
-
 ***
 ## FAQ
 
-* permanent [FAQ](http://magit.vc/manual/magit/FAQ.html)
-* recent [[FAQ|FAQ]]
-* old [[FAQ for 1.4.2|FAQ#faq-for-142]]
+* [FAQ](http://magit.vc/manual/magit/FAQ.html)
+* [[FAQ+ (recent additions)|FAQ]]
 
 ***
 ## Tutorials
