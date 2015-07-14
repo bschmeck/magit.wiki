@@ -29,8 +29,16 @@
 ***
 
 <p align="center">
-  Please consider supporting development by making a
-  <a href="http://magit.vc/donations.html">donation</a>.
+  <b>
+    Please consider supporting development by making a
+    <a href="http://magit.vc/donations.html">donation</a>.
+  </b>
+</p>
+***
+
+<p align="center">
+  Magit <b>2.1</b> and later (aka &gt; <b>20150701</b>)
+  requires at least Emacs <b>24.4</b> and Git <b>1.9.4</b>.
 </p>
 ***
 
