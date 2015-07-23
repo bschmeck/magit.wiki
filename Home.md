@@ -41,7 +41,6 @@
   User who haven't read the
   <a href="http://magit.vc/manual/magit/FAQ.html"><b>FAQ</b></a>
   are frequently surprised that:
-  <img src="http://magit.vc/img/l.png" align="top">
 </p>
 
 - Magit 2.1 and later (aka > 20150701) requires at least
