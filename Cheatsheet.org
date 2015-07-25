@@ -1,4 +1,4 @@
-This is for the upcoming ~2.1.0~ release, and not complete yet.
+This is for the ~2.1.0~ release, and not complete yet.
 
 * Section commands
 
