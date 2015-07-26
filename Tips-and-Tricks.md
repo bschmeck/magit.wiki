@@ -1,12 +1,5 @@
 This page is dedicated to tips n' tricks.
 
-## New magit interface (the next branch)
-
-Unlike what I have heard people suggest elsewhere this is **not** a
-fairly complete list of new features.  Such a list will be much much
-longer once I have written it.  This is just a list of some of the
-new features that someone though to be worth to mention here.
-
 ### New features
 
 * commit
@@ -46,3 +39,9 @@ Similar to how it's possible to instead open a directory in dired while
 completing a file name (using `C-d`) you can also instead bring up the
 appropriate Magit status buffer.  This does require some setup, see
 `ido-enter-magit-status`'s doc-string.
+
+## Performance hints
+
+### Performance with virtualbox-mounted directories is bad
+
+According to #2108 has the same issue and using ext2 helps.
