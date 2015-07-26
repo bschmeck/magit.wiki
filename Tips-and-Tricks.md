@@ -1,4 +1,4 @@
-This page is dedicated to tips n' tricks.
+This page is dedicated to tips n' tricks. Feel free to add you own.
 
 ### New features
 
