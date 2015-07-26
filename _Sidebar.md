@@ -21,3 +21,4 @@
 * [[Changed Key Bindings|Changed Key Bindings]]
 * [[Pushing from Windows|Pushing with Magit from Windows]]
 * [[History Manipulation|History Manipulation]]
+* [[Tips and Tricks|Tips and Tricks]]
