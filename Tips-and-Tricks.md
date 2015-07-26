@@ -44,4 +44,4 @@ appropriate Magit status buffer.  This does require some setup, see
 
 ### Performance with virtualbox-mounted directories is bad
 
-According to #2108 has the same issue and using ext2 helps.
+According to [#2108](https://github.com/magit/magit/issues/2108) Git has the same issue and using ext2 helps.
