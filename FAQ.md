@@ -41,6 +41,10 @@ Magit is not expected to work under such conditions. It sure would be
 nice if it did, and maybe some day it will. But for now I recommend
 you use the command line to complete this one commit.
 
+### Git is slow on Windows
+
+http://www.lonecpluspluscoder.com/tag/git/ has some posts about improving performance by using the alternative "Git for Windows" installer, and Emacs integration thereof.
+
 ----
 
 You might also be interested in the following pages here on the wiki.
