@@ -1,1 +1,0 @@
-I am using a self-built Debian package of emacs25 due to a [bug](http://debbugs.gnu.org/cgi/bugreport.cgi?bug=16737) in emacs24. Unfortunately it seems that magit is unable to find `emacsclient` despite the fact that it can be found in the usual location (for Debian at least), `/usr/bin/emacsclient.emacs25`.
