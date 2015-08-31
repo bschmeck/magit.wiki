@@ -1,0 +1,29 @@
+Sometimes a user suggests that some infix argument or suffix command be added to a popup and the maintainer decides otherwise, usually because he feels that would not serve all users well. In other case he might just want some time to consider the proposal, or would like to delay adding the argument or command, until some preparations are done. **But fear not, you can usually just add it yourself.**
+
+How that is done is described in the [Magit-Popup manual](http://magit.vc/manual/magit-popup) in the node [Customizing existing popups](http://magit.vc/manual/magit-popup/Customizing-existing-popups.html).
+
+When a suggestion is rejected, then the user is usually encouraged to add an entry here. These entries serve as examples and you might even discover a suggested binding that you like but didn't think of yourself.
+
+** `magit-log-popup`
+*** add argument `--no-merge`
+
+```lisp
+(magit-define-popup-switch 'magit-log-popup
+  ?m "Omit merge commits" "--no-merge")
+```
+
+Proposed in https://github.com/magit/magit/issues/2137.
+
++1
+
+** `magit-dispatch-popup`
+*** add command `--
+
+```lisp
+(magit-define-popup-action 'magit-dispatch-popup
+  ?x "Reset" 'magit-reset ?!)
+```
+
+Proposed in https://github.com/magit/magit/issues/2141.
+
++1
