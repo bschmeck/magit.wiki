@@ -40,6 +40,21 @@ completing a file name (using `C-d`) you can also instead bring up the
 appropriate Magit status buffer.  This does require some setup, see
 `ido-enter-magit-status`'s doc-string.
 
+### Show staged and unstaged changes, but nothing else
+
+```lisp
+(defun magit-staging ()
+  (interactive)
+  (magit-mode-setup "*magit-staging: %a*" nil
+                    #'magit-status-mode
+                    (lambda ()
+                      (magit-insert-section (status)
+                        (magit-insert-unstaged-changes)
+                        (magit-insert-staged-changes)))))
+```
+
+Also see https://github.com/magit/magit/issues/2219.
+
 ## Performance hints
 
 ### Performance with virtualbox-mounted directories is bad
