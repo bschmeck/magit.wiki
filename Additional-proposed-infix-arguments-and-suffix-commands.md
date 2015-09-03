@@ -27,3 +27,11 @@ Proposed in https://github.com/magit/magit/issues/2137.
 Proposed in https://github.com/magit/magit/issues/2141.
 
 +1
+
+### `magit-patch-popup`
+#### add argument `--cover-letter`
+
+```lisp
+(magit-define-popup-switch 'magit-patch-popup
+  ?c "Generate cover letter" "--cover-letter")
+```
