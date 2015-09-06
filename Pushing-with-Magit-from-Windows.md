@@ -13,8 +13,8 @@
 # Introduction
 
 Under Windows, Magit is unable to intercept the password prompt from
-git, so operations requiring a password will hang indefinitely. It's
-possible to work around this by configuring git so that Magit doesn't
+Git, so operations requiring a password will hang indefinitely. It's
+possible to work around this by configuring Git so that Magit doesn't
 need to send it a password, there are several methods to do this.
 
 The following assumes native Emacs and [Git for Windows][wgit].
