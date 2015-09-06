@@ -73,7 +73,7 @@ setup given above.
 # Passphrase-less OpenSSH key
 
 If git uses a passphrase-less SSH key, then there is no need to type
-in anything. The procedure for installing keys depends the remote, for
+in anything. The procedure for installing keys depends on the remote, for
 Github see https://help.github.com/articles/generating-ssh-keys/.
 
 Pros:
